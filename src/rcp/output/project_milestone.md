@@ -1,0 +1,10 @@
+| Phase number | Brief description         | Detailed description                                                                                                                   |
+|--------------|---------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
+| 1            | Earthworks                | Begin excavation, grading, and preparation of the site to establish subgrade for the highway.                                          |
+| 2            | Drainage installation     | Construct side drains to manage rainwater runoff, ensuring proper drainage along the highway, following AASHTO standards.              |
+| 3            | Pavement layers           | Install the base course, asphalt layers, and finish with a final wearing course, ensuring material quality meets standard specifications. |
+| 4            | Sidewalks and curbs       | Construct sidewalks and curbs alongside the highway, ensuring compliance with accessibility guidelines and local regulations.              |
+| 5            | Signage installation      | Install road signage and markings as per design specifications, ensuring visibility and compliance with AASHTO guidelines.                |
+| 6            | Street lighting           | Install street lighting along the highway to ensure safety and visibility, adhering to safety standards and local regulations.            |
+| 7            | Quality Assurance/Control  | Perform final quality checks and inspections across all phases of construction to ensure adherence to the specified standards and regulations. |
+| 8            | Handover                  | Complete final documentation and hand over the project to the relevant authorities, ensuring all aspects meet project specifications.     |

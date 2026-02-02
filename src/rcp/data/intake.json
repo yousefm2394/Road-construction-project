@@ -1,0 +1,31 @@
+{
+  "main_objective": "New highway link",
+  "length_km": 5.0,
+  "typical_lane_count": 2,
+  "shoulder_width_m": 2.5,
+  "location_text": "New Administrative Capital, Cairo",
+  "terrain": "Urban",
+  "traffic_capacity": "Mixed traffic",
+  "classification": "Urban arterial",
+  "design_speed_kph": 80,
+  "quality_level": "High (20-year)",
+  "design_standards": [
+    "AASHTO",
+    "Egyptian Code"
+  ],
+  "design_standards_other_text": null,
+  "ancillary_works": [
+    "Sidewalks",
+    "Signage & Markings"
+  ],
+  "drainage": "Side drains + culverts",
+  "start_date": "2025-01-01",
+  "target_duration_days": 180,
+  "work_hours": "Mixed day/night",
+  "restricted_windows_text": null,
+  "safety_standards": "ISO 45001",
+  "safety_other_text": null,
+  "trir_target": 0.5,
+  "lti_target": 0,
+  "toolbox_talks_per_week": 3
+}
