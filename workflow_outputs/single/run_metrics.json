@@ -1,0 +1,25 @@
+{
+  "workflow": "single",
+  "status": "success",
+  "started_at_utc": "2026-03-09T21:24:20.417029+00:00",
+  "finished_at_utc": "2026-03-09T21:27:39.284901+00:00",
+  "duration_seconds": 198.868,
+  "token_usage": {
+    "per_crew": {
+      "single_crew": {
+        "total_tokens": 76982,
+        "prompt_tokens": 67486,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 9496,
+        "successful_requests": 24
+      }
+    },
+    "total": {
+      "total_tokens": 76982,
+      "prompt_tokens": 67486,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 9496,
+      "successful_requests": 24
+    }
+  }
+}

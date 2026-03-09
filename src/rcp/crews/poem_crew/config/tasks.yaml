@@ -670,6 +670,21 @@ phase_materials:
 
 
 
+combine_dependencies_durations:
+  description: >
+    You MUST call the tool "combine_dependency_and_duration_tables_tool" exactly once with:
+    - dependency_md_path: "output/project_dependencies.md"
+    - duration_md_path: "output/project_activity_durations.md"
+    - output_md_path: "output/project_dependencies_durations_combined.md"
+
+    Return ONLY the tool's success message (one line).
+
+  expected_output: >
+    A one-line tool result confirming the combined dependency+duration file was written.
+
+  agent: network_manager
+
+
 CPM_table:
   description: >
     You MUST call the tool "compute_cpm_table" exactly once with:

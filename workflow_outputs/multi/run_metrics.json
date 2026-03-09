@@ -1,0 +1,60 @@
+{
+  "workflow": "multi",
+  "status": "success",
+  "started_at_utc": "2026-03-09T21:22:46.133170+00:00",
+  "finished_at_utc": "2026-03-09T21:24:20.402813+00:00",
+  "duration_seconds": 94.27,
+  "token_usage": {
+    "per_crew": {
+      "core": {
+        "total_tokens": 5845,
+        "prompt_tokens": 4903,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 942,
+        "successful_requests": 4
+      },
+      "dependency": {
+        "total_tokens": 1402,
+        "prompt_tokens": 1068,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 334,
+        "successful_requests": 2
+      },
+      "duration": {
+        "total_tokens": 4247,
+        "prompt_tokens": 2496,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 1751,
+        "successful_requests": 3
+      },
+      "materials": {
+        "total_tokens": 2478,
+        "prompt_tokens": 1674,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 804,
+        "successful_requests": 1
+      },
+      "resource": {
+        "total_tokens": 9956,
+        "prompt_tokens": 6654,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 3302,
+        "successful_requests": 4
+      },
+      "cpm": {
+        "total_tokens": 3992,
+        "prompt_tokens": 3582,
+        "cached_prompt_tokens": 0,
+        "completion_tokens": 410,
+        "successful_requests": 5
+      }
+    },
+    "total": {
+      "total_tokens": 27920,
+      "prompt_tokens": 20377,
+      "cached_prompt_tokens": 0,
+      "completion_tokens": 7543,
+      "successful_requests": 19
+    }
+  }
+}

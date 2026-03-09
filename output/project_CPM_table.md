@@ -1,54 +1,44 @@
 | Phase number | Milestone name | Activity ID | Activity name | Duration (days) | Predecessors (Activity IDs) | ES | EF | LS | LF | Total Float (TF) | Free Float (FF) | Critical? |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 0 | Project Start | SUPER_START | SUPER_START | 0 |  | 0 | 0 | 0 | 0 | 0 | 0 | YES |
-| S01-P1 | Earthworks (S01) | S01-P1-A01 | Clear site of topsoil and vegetation | 2 | SUPER_START | 0 | 2 | 0 | 2 | 0 | 0 | YES |
-| S01-P1 | Earthworks (S01) | S01-P1-A02 | Excavate to required depth for roadbed | 5 | S01-P1-A01 | 2 | 7 | 2 | 7 | 0 | 0 | YES |
-| S01-P1 | Earthworks (S01) | S01-P1-A03 | Grade the terrain to establish drainage slopes | 4 | S01-P1-A02 | 7 | 11 | 7 | 11 | 0 | 0 | YES |
-| S01-P1 | Earthworks (S01) | S01-P1-A04 | Compact subgrade to required density | 3 | S01-P1-A03 | 11 | 14 | 11 | 14 | 0 | 0 | YES |
-| S01-P1 | Earthworks (S01) | S01-P1-A05 | Set out and prepare right-of-way borders | 2 | S01-P1-A04 | 14 | 16 | 14 | 16 | 0 | 0 | YES |
-| S01-P2 | Drainage installation (S01) | S01-P2-A01 | Outline locations for side drains | 1 | S01-P1-A05 | 16 | 17 | 16 | 17 | 0 | 0 | YES |
-| S01-P2 | Drainage installation (S01) | S01-P2-A02 | Trench excavation for side drains | 3 | S01-P2-A01 | 17 | 20 | 17 | 20 | 0 | 0 | YES |
-| S01-P2 | Drainage installation (S01) | S01-P2-A03 | Install side drains and connect with existing systems | 4 | S01-P2-A02 | 20 | 24 | 20 | 24 | 0 | 0 | YES |
-| S01-P2 | Drainage installation (S01) | S01-P2-A04 | Backfill around side drains and compact | 2 | S01-P2-A03 | 24 | 26 | 24 | 26 | 0 | 0 | YES |
-| S01-P3 | Pavement sub-base (S01) | S01-P3-A01 | Place sub-base materials in layers | 3 | S01-P2-A04 | 26 | 29 | 26 | 29 | 0 | 0 | YES |
-| S01-P3 | Pavement sub-base (S01) | S01-P3-A02 | Compact sub-base to meet specifications | 2 | S01-P3-A01 | 29 | 31 | 29 | 31 | 0 | 0 | YES |
-| S01-P4 | Pavement installation (S01) | S01-P4-A01 | Install base asphalt layer | 5 | S01-P3-A02 | 31 | 36 | 31 | 36 | 0 | 0 | YES |
-| S01-P4 | Pavement installation (S01) | S01-P4-A02 | Spread and compact intermediate asphalt layer | 4 | S01-P4-A01 | 36 | 40 | 36 | 40 | 0 | 0 | YES |
-| S01-P4 | Pavement installation (S01) | S01-P4-A03 | Place surface asphalt layer and finish | 6 | S01-P4-A02 | 40 | 46 | 40 | 46 | 0 | 0 | YES |
-| S01-P5 | Sidewalks and curbs (S01) | S01-P5-A01 | Install curbs along the roadside | 3 | S01-P4-A03 | 46 | 49 | 61 | 64 | 15 | 0 |  |
-| S01-P5 | Sidewalks and curbs (S01) | S01-P5-A02 | Construct sidewalks with proper materials and dimensions | 4 | S01-P5-A01 | 49 | 53 | 64 | 68 | 15 | 0 |  |
-| S01-P6 | Signage and road markings (S01) | S01-P6-A01 | Erect traffic signs at designated locations | 2 | S01-P5-A02 | 53 | 55 | 68 | 70 | 15 | 0 |  |
-| S01-P6 | Signage and road markings (S01) | S01-P6-A02 | Apply road markings as per regulations | 2 | S01-P6-A01 | 55 | 57 | 70 | 72 | 15 | 0 |  |
-| S01-P7 | QA/QC (Quality Assurance/Quality Control) (S01) | S01-P7-A01 | Conduct inspections on earthworks | 1 | S01-P5-A02, S01-P6-A02 | 57 | 58 | 72 | 73 | 15 | 0 |  |
-| S01-P7 | QA/QC (Quality Assurance/Quality Control) (S01) | S01-P7-A02 | Inspect and test drainage system functionality | 1 | S01-P7-A01 | 58 | 59 | 73 | 74 | 15 | 0 |  |
-| S01-P7 | QA/QC (Quality Assurance/Quality Control) (S01) | S01-P7-A03 | Test pavement layers for compliance | 1 | S01-P7-A02 | 59 | 60 | 74 | 75 | 15 | 0 |  |
-| S01-P8 | Finishing works (S01) | S01-P8-A01 | Clean up site and remove excess materials | 2 | S01-P7-A03 | 60 | 62 | 75 | 77 | 15 | 0 |  |
-| S01-P8 | Finishing works (S01) | S01-P8-A02 | Landscape disturbed areas and restore vegetation | 3 | S01-P8-A01 | 62 | 65 | 77 | 80 | 15 | 0 |  |
-| S01-P9 | Handover (S01) | S01-P9-A01 | Compile final documentation for handover | 1 | S01-P7-A03, S01-P8-A02 | 65 | 66 | 80 | 81 | 15 | 0 |  |
-| S01-P9 | Handover (S01) | S01-P9-A02 | Conduct final inspection with relevant authorities | 1 | S01-P9-A01 | 66 | 67 | 81 | 82 | 15 | 15 |  |
-| S02-P1 | Earthworks (S02) | S02-P1-A01 | Clear site of topsoil and vegetation | 2 | SUPER_START | 0 | 2 | 15 | 17 | 15 | 0 |  |
-| S02-P1 | Earthworks (S02) | S02-P1-A02 | Excavate to required depth for roadbed | 5 | S02-P1-A01 | 2 | 7 | 17 | 22 | 15 | 0 |  |
-| S02-P1 | Earthworks (S02) | S02-P1-A03 | Grade the terrain to establish drainage slopes | 4 | S02-P1-A02 | 7 | 11 | 22 | 26 | 15 | 0 |  |
-| S02-P1 | Earthworks (S02) | S02-P1-A04 | Compact subgrade to required density | 3 | S02-P1-A03 | 11 | 14 | 26 | 29 | 15 | 0 |  |
-| S02-P1 | Earthworks (S02) | S02-P1-A05 | Set out and prepare right-of-way borders | 2 | S02-P1-A04 | 14 | 16 | 29 | 31 | 15 | 0 |  |
-| S02-P2 | Drainage installation (S02) | S02-P2-A01 | Outline locations for side drains | 1 | S02-P1-A05 | 16 | 17 | 31 | 32 | 15 | 0 |  |
-| S02-P2 | Drainage installation (S02) | S02-P2-A02 | Trench excavation for side drains | 3 | S02-P2-A01 | 17 | 20 | 32 | 35 | 15 | 0 |  |
-| S02-P2 | Drainage installation (S02) | S02-P2-A03 | Install side drains and connect with existing systems | 4 | S02-P2-A02 | 20 | 24 | 35 | 39 | 15 | 0 |  |
-| S02-P2 | Drainage installation (S02) | S02-P2-A04 | Backfill around side drains and compact | 2 | S02-P2-A03 | 24 | 26 | 39 | 41 | 15 | 5 |  |
-| S02-P3 | Pavement sub-base (S02) | S02-P3-A01 | Place sub-base materials in layers | 3 | S01-P3-A02, S02-P2-A04 | 31 | 34 | 41 | 44 | 10 | 0 |  |
-| S02-P3 | Pavement sub-base (S02) | S02-P3-A02 | Compact sub-base to meet specifications | 2 | S02-P3-A01 | 34 | 36 | 44 | 46 | 10 | 10 |  |
-| S02-P4 | Pavement installation (S02) | S02-P4-A01 | Install base asphalt layer | 5 | S01-P4-A03, S02-P3-A02 | 46 | 51 | 46 | 51 | 0 | 0 | YES |
-| S02-P4 | Pavement installation (S02) | S02-P4-A02 | Spread and compact intermediate asphalt layer | 4 | S02-P4-A01 | 51 | 55 | 51 | 55 | 0 | 0 | YES |
-| S02-P4 | Pavement installation (S02) | S02-P4-A03 | Place surface asphalt layer and finish | 6 | S02-P4-A02 | 55 | 61 | 55 | 61 | 0 | 0 | YES |
-| S02-P5 | Sidewalks and curbs (S02) | S02-P5-A01 | Install curbs along the roadside | 3 | S02-P4-A03 | 61 | 64 | 61 | 64 | 0 | 0 | YES |
-| S02-P5 | Sidewalks and curbs (S02) | S02-P5-A02 | Construct sidewalks with proper materials and dimensions | 4 | S02-P5-A01 | 64 | 68 | 64 | 68 | 0 | 0 | YES |
-| S02-P6 | Signage and road markings (S02) | S02-P6-A01 | Erect traffic signs at designated locations | 2 | S02-P5-A02 | 68 | 70 | 68 | 70 | 0 | 0 | YES |
-| S02-P6 | Signage and road markings (S02) | S02-P6-A02 | Apply road markings as per regulations | 2 | S02-P6-A01 | 70 | 72 | 70 | 72 | 0 | 0 | YES |
-| S02-P7 | QA/QC (Quality Assurance/Quality Control) (S02) | S02-P7-A01 | Conduct inspections on earthworks | 1 | S02-P5-A02, S02-P6-A02 | 72 | 73 | 72 | 73 | 0 | 0 | YES |
-| S02-P7 | QA/QC (Quality Assurance/Quality Control) (S02) | S02-P7-A02 | Inspect and test drainage system functionality | 1 | S02-P7-A01 | 73 | 74 | 73 | 74 | 0 | 0 | YES |
-| S02-P7 | QA/QC (Quality Assurance/Quality Control) (S02) | S02-P7-A03 | Test pavement layers for compliance | 1 | S02-P7-A02 | 74 | 75 | 74 | 75 | 0 | 0 | YES |
-| S02-P8 | Finishing works (S02) | S02-P8-A01 | Clean up site and remove excess materials | 2 | S02-P7-A03 | 75 | 77 | 75 | 77 | 0 | 0 | YES |
-| S02-P8 | Finishing works (S02) | S02-P8-A02 | Landscape disturbed areas and restore vegetation | 3 | S02-P8-A01 | 77 | 80 | 77 | 80 | 0 | 0 | YES |
-| S02-P9 | Handover (S02) | S02-P9-A01 | Compile final documentation for handover | 1 | S02-P7-A03, S02-P8-A02 | 80 | 81 | 80 | 81 | 0 | 0 | YES |
-| S02-P9 | Handover (S02) | S02-P9-A02 | Conduct final inspection with relevant authorities | 1 | S02-P9-A01 | 81 | 82 | 81 | 82 | 0 | 0 | YES |
-| 999 | Project Finish | SUPER_FINISH | SUPER_FINISH | 0 | S01-P9-A02, S02-P9-A02 | 82 | 82 | 82 | 82 | 0 | 0 | YES |
+| S01-P1 | Earthworks (S01) | S01-P1-A01 | Site clearance and grubbing | 7 | SUPER_START | 0 | 7 | 0 | 7 | 0 | 0 | YES |
+| S01-P1 | Earthworks (S01) | S01-P1-A02 | Excavation for subgrade | 10 | S01-P1-A01 | 7 | 17 | 7 | 17 | 0 | 0 | YES |
+| S01-P1 | Earthworks (S01) | S01-P1-A03 | Compaction of subgrade material | 5 | S01-P1-A02 | 17 | 22 | 17 | 22 | 0 | 0 | YES |
+| S01-P1 | Earthworks (S01) | S01-P1-A04 | Removal of unsuitable materials | 3 | S01-P1-A03 | 22 | 25 | 22 | 25 | 0 | 0 | YES |
+| S01-P2 | Drainage installation (S01) | S01-P2-A01 | Excavation for side drains | 5 | S01-P1-A04 | 25 | 30 | 25 | 30 | 0 | 0 | YES |
+| S01-P2 | Drainage installation (S01) | S01-P2-A02 | Installation of side drains | 8 | S01-P2-A01 | 30 | 38 | 30 | 38 | 0 | 0 | YES |
+| S01-P2 | Drainage installation (S01) | S01-P2-A03 | Backfilling around side drains | 4 | S01-P2-A02 | 38 | 42 | 38 | 42 | 0 | 0 | YES |
+| S01-P3 | Subbase preparation (S01) | S01-P3-A01 | Placement of subbase material | 7 | S01-P2-A03 | 42 | 49 | 42 | 49 | 0 | 0 | YES |
+| S01-P3 | Subbase preparation (S01) | S01-P3-A02 | Compaction of subbase material | 5 | S01-P3-A01 | 49 | 54 | 49 | 54 | 0 | 0 | YES |
+| S01-P4 | Pavement layer 1 (S01) | S01-P4-A01 | Placement of base course | 10 | S01-P3-A02 | 54 | 64 | 54 | 64 | 0 | 0 | YES |
+| S01-P4 | Pavement layer 1 (S01) | S01-P4-A02 | Compaction of base course | 5 | S01-P4-A01 | 64 | 69 | 64 | 69 | 0 | 0 | YES |
+| S01-P5 | Pavement layer 2 (S01) | S01-P5-A01 | Placement of surface course | 10 | S01-P4-A02 | 69 | 79 | 69 | 79 | 0 | 0 | YES |
+| S01-P5 | Pavement layer 2 (S01) | S01-P5-A02 | Compaction of surface course | 5 | S01-P5-A01 | 79 | 84 | 79 | 84 | 0 | 0 | YES |
+| S01-P6 | Sidewalk and curb works (S01) | S01-P6-A01 | Excavation for sidewalks | 5 | S01-P5-A02 | 84 | 89 | 114 | 119 | 30 | 0 |  |
+| S01-P6 | Sidewalk and curb works (S01) | S01-P6-A02 | Placement of sidewalk materials | 5 | S01-P6-A01 | 89 | 94 | 119 | 124 | 30 | 0 |  |
+| S01-P6 | Sidewalk and curb works (S01) | S01-P6-A03 | Installation of curbs | 4 | S01-P6-A02 | 94 | 98 | 124 | 128 | 30 | 0 |  |
+| S01-P7 | Signage and markings (S01) | S01-P7-A01 | Installation of road signage | 3 | S01-P6-A03 | 98 | 101 | 128 | 131 | 30 | 0 |  |
+| S01-P7 | Signage and markings (S01) | S01-P7-A02 | Application of road markings | 3 | S01-P7-A01 | 101 | 104 | 131 | 134 | 30 | 0 |  |
+| S01-P8 | Quality Assurance/Control (S01) | S01-P8-A01 | Quality inspection of all completed works | 4 | S01-P6-A03, S01-P7-A02 | 104 | 108 | 134 | 138 | 30 | 0 |  |
+| S01-P9 | Handover (S01) | S01-P9-A01 | Final inspection and documentation | 5 | S01-P8-A01 | 108 | 113 | 138 | 143 | 30 | 30 |  |
+| S02-P1 | Earthworks (S02) | S02-P1-A01 | Site clearance and grubbing | 7 | SUPER_START | 0 | 7 | 30 | 37 | 30 | 0 |  |
+| S02-P1 | Earthworks (S02) | S02-P1-A02 | Excavation for subgrade | 10 | S02-P1-A01 | 7 | 17 | 37 | 47 | 30 | 0 |  |
+| S02-P1 | Earthworks (S02) | S02-P1-A03 | Compaction of subgrade material | 5 | S02-P1-A02 | 17 | 22 | 47 | 52 | 30 | 0 |  |
+| S02-P1 | Earthworks (S02) | S02-P1-A04 | Removal of unsuitable materials | 3 | S02-P1-A03 | 22 | 25 | 52 | 55 | 30 | 0 |  |
+| S02-P2 | Drainage installation (S02) | S02-P2-A01 | Excavation for side drains | 5 | S02-P1-A04 | 25 | 30 | 55 | 60 | 30 | 0 |  |
+| S02-P2 | Drainage installation (S02) | S02-P2-A02 | Installation of side drains | 8 | S02-P2-A01 | 30 | 38 | 60 | 68 | 30 | 0 |  |
+| S02-P2 | Drainage installation (S02) | S02-P2-A03 | Backfilling around side drains | 4 | S02-P2-A02 | 38 | 42 | 68 | 72 | 30 | 12 |  |
+| S02-P3 | Subbase preparation (S02) | S02-P3-A01 | Placement of subbase material | 7 | S01-P3-A02, S02-P2-A03 | 54 | 61 | 72 | 79 | 18 | 0 |  |
+| S02-P3 | Subbase preparation (S02) | S02-P3-A02 | Compaction of subbase material | 5 | S02-P3-A01 | 61 | 66 | 79 | 84 | 18 | 18 |  |
+| S02-P4 | Pavement layer 1 (S02) | S02-P4-A01 | Placement of base course | 10 | S01-P5-A02, S02-P3-A02 | 84 | 94 | 84 | 94 | 0 | 0 | YES |
+| S02-P4 | Pavement layer 1 (S02) | S02-P4-A02 | Compaction of base course | 5 | S02-P4-A01 | 94 | 99 | 94 | 99 | 0 | 0 | YES |
+| S02-P5 | Pavement layer 2 (S02) | S02-P5-A01 | Placement of surface course | 10 | S02-P4-A02 | 99 | 109 | 99 | 109 | 0 | 0 | YES |
+| S02-P5 | Pavement layer 2 (S02) | S02-P5-A02 | Compaction of surface course | 5 | S02-P5-A01 | 109 | 114 | 109 | 114 | 0 | 0 | YES |
+| S02-P6 | Sidewalk and curb works (S02) | S02-P6-A01 | Excavation for sidewalks | 5 | S02-P5-A02 | 114 | 119 | 114 | 119 | 0 | 0 | YES |
+| S02-P6 | Sidewalk and curb works (S02) | S02-P6-A02 | Placement of sidewalk materials | 5 | S02-P6-A01 | 119 | 124 | 119 | 124 | 0 | 0 | YES |
+| S02-P6 | Sidewalk and curb works (S02) | S02-P6-A03 | Installation of curbs | 4 | S02-P6-A02 | 124 | 128 | 124 | 128 | 0 | 0 | YES |
+| S02-P7 | Signage and markings (S02) | S02-P7-A01 | Installation of road signage | 3 | S02-P6-A03 | 128 | 131 | 128 | 131 | 0 | 0 | YES |
+| S02-P7 | Signage and markings (S02) | S02-P7-A02 | Application of road markings | 3 | S02-P7-A01 | 131 | 134 | 131 | 134 | 0 | 0 | YES |
+| S02-P8 | Quality Assurance/Control (S02) | S02-P8-A01 | Quality inspection of all completed works | 4 | S02-P6-A03, S02-P7-A02 | 134 | 138 | 134 | 138 | 0 | 0 | YES |
+| S02-P9 | Handover (S02) | S02-P9-A01 | Final inspection and documentation | 5 | S02-P8-A01 | 138 | 143 | 138 | 143 | 0 | 0 | YES |
+| 999 | Project Finish | SUPER_FINISH | SUPER_FINISH | 0 | S01-P9-A01, S02-P9-A01 | 143 | 143 | 143 | 143 | 0 | 0 | YES |

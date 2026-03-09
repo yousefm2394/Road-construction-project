@@ -1,0 +1,733 @@
+# src/guide_creator_flow/crews/content_crew/config/tasks.yaml
+
+
+propose_milestones:
+  description: >
+    Using {road_json} and {ancillary_works_md} as the ONLY sources of truth, define execution-phase milestones for the road
+    construction project.
+
+    IMPORTANT CONTEXT:
+    - Assume all design, approvals, permitting, and utility coordination are already completed.
+    - The project timeline MUST start with earthworks and continue through construction,
+      finishing works, quality control, and final handover.
+    - Do NOT include project initiation, design, environmental approvals, or utility coordination
+      as milestones.
+    
+    ANCILLARY WORKS (MANDATORY SCOPE):
+      - The milestones MUST account for ancillary works specified in the {ancillary_works_md}
+      - If the intake includes "Street lighting", the milestones MUST include either:
+        (a) a dedicated milestone that explicitly mentions street lighting, OR
+        (b) explicit mention of street lighting inside the detailed description of the
+          most appropriate milestone (e.g., finishing works or road furniture).
+      - Do NOT ignore any ancillary work items included in {ancillary_works_md}
+
+    The milestones must reflect a realistic construction execution sequence based on
+    the intake details, including (but not limited to):
+    earthworks, drainage and culverts, pavement layers, sidewalks and curbs,
+    signage and road markings, QA/QC, and handover.
+
+    IMPORTANT:
+    Return ONLY a markdown table.
+    Do NOT include any text before or after the table.
+    The table MUST have exactly three columns with the following headers:
+    | Phase number | Brief description | Detailed description |
+
+  expected_output: >
+    A markdown table showing construction execution milestones starting from earthworks
+    and ending with handover.
+
+  agent: project_manager
+  output_file: output/project_milestone.md
+
+propose_activities:
+  Context:
+   - propose_milestones
+
+  description: >
+    Using {road_json} and the {ancillary_works_md},
+    expand the milestones provided into a realistic set of
+    construction execution activities.
+
+    IMPORTANT PROJECT ASSUMPTION (MANDATORY):
+    - ALL design activities have already been fully completed
+      prior to the start of this project.
+    - This includes (but is not limited to):
+      drainage design, sidewalks and curbs design,
+      signage and markings design, pavement design,
+      and any other form of engineering or layout design.
+    - The activities generated MUST represent ONLY
+      on-site construction, installation, inspection,
+      testing, finishing, and handover works.
+
+    HARD FILTER (MANDATORY):
+    - The Activity name column MUST NOT contain any of the following words or phrases
+      (case-insensitive, substring match):
+      design, redesign, plan, planning, layout, detail, detailing,
+      drawing, shop drawing, IFC, approval, submit, submission, review, RFI,
+      method statement, documentation, document, report, formal, meeting, workshop.
+    - Activities MUST be physical on-site construction, installation, testing,
+      inspection, cleanup, or restoration actions only.
+
+    MANDATORY SELF-CHECK (NO EXCEPTIONS):
+    - Before finalizing the table, scan every Activity name.
+    - If ANY banned word appears, you MUST rewrite that activity into an on-site,
+      physical action and remove the banned word.
+    - Return ONLY the corrected table.
+
+    ANCILLARY WORKS (MANDATORY SCOPE):
+    - The road intake includes the following ancillary works that MUST be accounted for
+      in the activity list (as applicable to the milestones), using ONLY on-site,
+      physical construction/installation/testing activities:
+      {ancillary_works_md}
+    - Add the needed activities under the most appropriate existing milestone.
+    - Ancillary works MUST be mapped to existing milestones as follows:
+      * Sidewalks → "Sidewalks and Curbs"
+      * Street lighting → "Finishing Works" or "Signage and Road Markings"
+      * Signage & Markings → "Signage and Road Markings"
+      * Bus bays/Stops → "Sidewalks and Curbs" or "Finishing Works"
+      * Median/Footpaths → "Earthworks" (construction) and/or "Finishing Works"
+      * None → No ancillary-related activities shall be added
+
+
+      
+    STRICT PROHIBITIONS (MANDATORY):
+    - It is STRICTLY FORBIDDEN to include any activity related to:
+      * designing
+      * planning
+      * detailing
+      * layout preparation
+      * material preparation not involving physical on-site work
+    - Examples of FORBIDDEN activities include:
+      * "Design drainage layout"
+      * "Design sidewalks and curbs layout"
+      * "Design signage and markings"
+      * "Prepare base layer material"
+    - All activities MUST correspond to tangible,
+      physical construction or verification work
+      performed on site.
+
+    EXCEPTIONS (MANDATORY):
+    - GLOBAL CONSTRAINTS (apply to the ENTIRE output table, not per phase):
+      1) The activity name "SUPER_START" MUST appear EXACTLY ONCE in the entire table.
+      2) The activity name "SUPER_FINISH" MUST appear EXACTLY ONCE in the entire table.
+      3) SUPER_START MUST be in Phase 1 AND MUST be the FIRST row of the entire table.
+      4) SUPER_FINISH MUST be in the FINAL phase AND MUST be the LAST row of the entire table.
+      5) It is STRICTLY FORBIDDEN to add SUPER_START or SUPER_FINISH in any other phase.
+
+    RULES (STRICT):
+    - Do NOT change, add, remove, rename, split, or reorder milestones.
+    - Use the same name of the milestones. Do not change the names of the milestones.
+    - Output must contain the SAME milestones, in the SAME order.
+    - phase_number and milestone_name MUST exactly match milestones_json.
+    - For each milestone, create a variable number of logically ordered activities,
+      proportional to the milestone’s scope and complexity.
+    - Activity names must be concise, construction-oriented,
+      and practice-based.
+    - Avoid micro-tasks, vague tasks, and non-physical tasks.
+    - Do NOT duplicate activities within a milestone.
+
+    ID RULES (MANDATORY):
+    - activity_id MUST follow this format:
+      - The letter "P", followed by the phase number
+      - A dash "-"
+      - The letter "A", followed by a two-digit activity sequence number
+      - For normal activities, start numbering at A01
+        (A00 and A99 are reserved for dummy nodes only).
+    - Examples:
+      - P3-A01
+      - P3-A02
+      - P3-A10
+    - DUMMY NODE IDs (MANDATORY):
+      - SUPER_START MUST have Activity ID "P1-A00"
+      - SUPER_FINISH MUST have Activity ID "P<final_phase>-A99"
+      - These IDs are RESERVED and must not be used by any other activity.
+
+    OUTPUT (NO EXCEPTIONS):
+    - One markdown table listing the activities
+    - No extra text, headings, explanations, or code fences.
+
+  expected_output: >
+    A markdown table that displays:
+    Phase number | Milestone name | Activity ID | Activity name
+
+  agent: project_manager
+  output_file: output/project_activities.md
+
+phase_project_activities:
+  description: >
+    Using output/project_activities.md as the ONLY source of truth:
+
+    1) Call the tool "phase_activities_by_length" to generate a phased activity list
+       based strictly on the road length (length_km) read from inputs/road_requirements.json.
+    3) The tool will automatically write the output file
+       output/project_activities_phased.md.
+
+    Do NOT manually rewrite, edit, summarize, or invent activities.
+    Do NOT attempt to phase activities yourself.
+    The tool output is the single source of truth.
+
+  expected_output: >
+    A phased project activity list saved as output/project_activities_phased.md,
+    with segment-aware Phase numbers and Activity IDs.
+
+  agent: project_manager
+
+
+
+
+# sequencing_task:
+#   description: >
+#     {activities_md}
+
+#     Using the activities produced in project_activities.md as the ONLY source of truth,
+#     define the logical sequencing and dependencies between activities for the road
+#     construction project.
+
+#     IMPORTANT:
+#     Return ONLY a markdown table.
+#     Do NOT include any text before or after the table.
+
+#     TABLE REQUIREMENTS (STRICT):
+#     The table MUST have exactly five columns with the following headers:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) |
+
+#     RULES (STRICT):
+#     - SUPER NODES (STRICT, APPLY GLOBALLY):
+#       - SUPER_START must have predecessors "—".
+#       - Any activity that is intended to start the project (no real predecessors) MUST list SUPER_START as its ONLY predecessor.
+#       - SUPER_FINISH must list as predecessors ONLY the true terminal activities (activities that have no successors in the final network).
+#       - Do NOT add artificial predecessors just to avoid linking to SUPER_START or SUPER_FINISH.
+#     - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+#     - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the activities table.
+#     - Provide one row per activity (same number of rows as the activities table).
+#     - Predecessors must reference valid Activity IDs from the SAME activities list only.
+#     - Use a comma-separated list for multiple predecessors (e.g., "P2-A01, P2-A03").
+#     - Use "—" (em dash) if an activity has no predecessors.
+#     - Use only finish to start logic between the activities
+#     - Dependencies must reflect realistic road construction execution logic:
+#       * Planning, design, and permitting activities gate construction start.
+#       * Utility coordination and relocations precede affected earthworks and pavement works.
+#       * Earthworks precede subbase, base, and asphalt layers.
+#       * Asphalt works precede markings, signage, and commissioning.
+#     - Avoid over-constraining the network:
+#       * Do NOT make every activity depend on all previous activities.
+#       * Use the minimum set of predecessors needed to preserve logical correctness.
+#       * Ensure each phase has at least 2 activities that can run in parallel where logically possible (i.e., do not serialize everything).
+#     - Cross-phase dependencies are allowed where realistic and necessary.
+#     - The SUPER_FINISH row must contain the terminal activities in its Predecessors cell (comma-separated).
+
+
+#   expected_output: >
+#     A markdown table that displays:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) |
+
+#   agent: dependency_manager
+#   output_file: output/project_activity_dependencies.md
+
+sequencing_task:
+  description: >
+    Using output/project_activities_phased.md as the only source of truth:
+
+    1) Call the tool "build_dependencies_by_milestone" to generate
+       output/project_dependencies.md
+
+
+    Do not manually write dependencies
+
+  expected_output: >
+    A markdown table to be outputted from the tool
+
+  agent: project_manager
+
+
+
+# estimate_durations:
+#   Context:
+#     - sequencing_task
+#   description: >
+
+#     Using the activity sequencing and dependencies produced in
+#     project_dependencies.md as the ONLY source of truth,
+#     assign a realistic duration (in calendar days) to all activity IDs that start with S01 ONLY
+
+#     The defined Finish-to-Start dependencies must be used to inform
+#     realistic duration assignment, considering:
+#     - logical gating activities,
+#     - critical path sensitivity,
+#     - opportunities for parallel execution already captured by the sequencing,
+#     - and typical road construction productivity under the given project constraints.
+
+#     IMPORTANT:
+#     The super start and super finish dummy nodes have a duration of 0
+#     Return ONLY a markdown table.
+#     Do NOT include any text before or after the table.
+
+#     TABLE REQUIREMENTS (STRICT):
+#     The table MUST have exactly six columns with the following headers:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) | Duration (days) |
+
+#     RULES (STRICT):
+#     - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+#     - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the sequencing table.
+#     - Provide one row per activity (same number of rows as the sequencing table).
+#     - The Predecessors (Activity IDs) cell MUST exactly match the sequencing table for the same activity.
+#     - Duration must be an integer number of days (no decimals).
+#     - Use only Finish-to-Start logic between activities (already reflected by the predecessor list).
+#     - Durations must be realistic for an urban arterial/highway road project given the road intake details
+#       (project length, terrain, lane count, work hours, standards, drainage, and complexity).
+#     - Avoid extreme values unless clearly justified by scope or logical position in the sequence.
+
+#   expected_output: >
+#     A markdown table that displays:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) | Duration (days) |
+
+#   agent: duration_manager
+#   output_file: output/project_activity_durations.md
+
+
+# estimate_durations:
+#   context:
+#     - sequencing_task
+#   description: >
+#     Using the activity sequencing and dependencies produced in
+#     output/project_dependencies.md as the ONLY source of truth,
+#     assign realistic durations (in calendar days) to all activity IDs that start with S01 ONLY.
+
+#     WHAT "ONLY SOURCE OF TRUTH" MEANS (STRICT):
+#     - You MUST copy Phase number, Milestone name, Activity ID, Activity name, and
+#       Predecessors (Activity IDs) EXACTLY as they appear in output/project_dependencies.md.
+#     - Do NOT change, add, remove, rename, split, merge, or reorder any rows for S01.
+#     - Do NOT modify predecessor strings (including commas/spaces). They must match exactly.
+
+#     DURATION ASSIGNMENT OBJECTIVE:
+#     - Produce durations that are realistic for an urban arterial/highway road segment under typical
+#       contractor productivity and constraints.
+#     - Use the predecessor structure to reflect gating and critical-path sensitivity:
+#       activities that gate many downstream activities should not be unrealistically short;
+#       activities that are naturally quick (e.g., signage installation) should not be inflated.
+
+#     KEY LOGIC (MANDATORY):
+#     - Use Finish-to-Start logic only (already represented by the predecessor list).
+#     - Recognize parallelism ALREADY captured in the dependencies:
+#       if an activity is linked to SUPER_START, it can run in parallel with other SUPER_START tasks.
+#       Do NOT "force" realism by changing predecessors—handle realism via durations only.
+#     - Apply a "setup + production" mindset:
+#       many site activities have a minimum practical duration (mobilization/setup/curing/QA hold points),
+#       even if the work quantity is small.
+
+#     CALENDAR-DAY RULES (STRICT):
+#     - Duration must be an integer number of days (no decimals).
+#     - SUPER_START and SUPER_FINISH must have Duration (days) = 0.
+#     - Avoid extreme values unless clearly justified by the activity scope or its logical role.
+
+#     REALISTIC BOUNDS BY WORK TYPE (USE THESE RANGES):
+#     - Site clearing / vegetation removal: 1–5 days
+#     - Excavation for roadway alignment (bulk earthworks): 3–14 days
+#     - Grading for elevation and slope: 2–10 days
+#     - Compaction of subgrade: 2–7 days
+#     - Excavation for side drains: 2–10 days
+#     - Installation of side drain pipes: 2–10 days
+#     - Backfilling/compaction around drains: 1–7 days
+#     - Placement of sub-base material: 2–12 days
+#     - Compaction of sub-base: 1–6 days
+#     - Installation of base layer material: 2–12 days
+#     - Compaction of base: 1–6 days
+#     - Tack coat: 1–3 days
+#     - Asphalt placement: 2–10 days
+#     - Asphalt compaction: 1–5 days
+#     - Sidewalk excavation: 2–10 days
+#     - Curb stone installation: 2–12 days
+#     - Sidewalk material placement: 2–12 days
+#     - Sidewalk finishing/surface treatment: 1–7 days
+#     - Road signs installation: 1–5 days
+#     - Road markings application: 1–5 days
+#     - QA/QC inspections/tests/verification (each step): 1–5 days
+#     - Final inspection/sign-off: 1–3 days
+#     - Handover & documentation: 1–5 days
+
+#     CONSISTENCY CHECKS (MANDATORY):
+#     - Durations must be coherent across the S01 chain:
+#       excavation/grading/subgrade/sub-base/base/asphalt should not be dominated by 1-day entries.
+#     - QA/QC should not be longer than the major production activities it is verifying,
+#       unless the sequence strongly indicates hold points (still keep within bounds above).
+#     - If two consecutive activities are tightly coupled (e.g., "placement" then "compaction"),
+#       compaction should usually be shorter than placement, unless there is a clear reason otherwise.
+
+#     OUTPUT FORMAT (STRICT):
+#     Return ONLY a markdown table.
+#     Do NOT include any text before or after the table.
+#     The table MUST have exactly six columns with the following headers:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) | Duration (days) |
+
+#     ROW SELECTION (STRICT):
+#     - Include ALL rows where Activity ID starts with S01, plus SUPER_START if it appears in the S01 set.
+#     - Do NOT include S02, S03, or any other segments.
+
+#   expected_output: >
+#     A markdown table that displays:
+#     | Phase number | Milestone name | Activity ID | Activity name | Predecessors (Activity IDs) | Duration (days) |
+
+#   agent: duration_manager
+#   output_file: output/project_activity_durations.md
+
+estimate_durations:
+  description: >
+    {activities_md}
+
+    Using the activities produced in activities_md as the ONLY source of truth,
+    estimate the execution duration (in calendar days) required for each activity.
+
+    IMPORTANT SCOPE BASIS (MANDATORY):
+    - Treat durations as representative execution durations for a typical road construction project
+      under normal working conditions.
+    - Durations are per activity as listed; do NOT aggregate, split, or otherwise reinterpret activities.
+    - Do NOT infer or assume sequencing, dependencies, or critical paths.
+      Each activity duration must be estimated independently based on its scope as implied by the activity name.
+
+    IMPORTANT:
+    Return ONLY a markdown table.
+    Do NOT include any text before or after the table.
+    The table MUST have exactly five columns with the following headers:
+    | Phase number | Milestone name | Activity ID | Activity name | Duration (days) |
+
+    RULES (STRICT):
+    - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+    - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match
+      the activities_md table.
+    - Provide one row per activity (same number of rows as the input table).
+    - The ONLY allowed addition is the column:
+      Duration (days)
+    - Duration must be an integer number of calendar days.
+    - If an activity represents a dummy or control node (e.g., SUPER_START or SUPER_FINISH),
+      then set Duration (days) = 0.
+    - For all other activities, estimate a realistic duration based on typical construction practice
+      implied by the activity name and scope.
+    - Do NOT include explanatory notes, assumptions, or commentary.
+    - Do NOT introduce additional columns or modify the table structure in any way.
+
+  expected_output: >
+    A markdown table that reproduces the activities_md table exactly,
+    with an additional column:
+    | Duration (days) |
+
+  agent: project_manager
+  output_file: output/project_activity_durations.md
+
+
+estimate_durations_phased:
+  context:
+  - estimate_durations
+  description: >
+
+    use the tool phase_by_duration to phase the durations by length and return the output file
+
+  expected_output: >
+    A markdown table to be outputted from the tool phase_by_duration
+
+  agent: project_manager
+
+estimate_materials:
+  description: >
+    {activities_md}
+
+
+    {road_json}
+    
+    Using the activities produced in project_activities.md as the ONLY sources of truth,
+    estimate the key road construction material resources required for each activity.
+
+    IMPORTANT SCOPE BASIS (MANDATORY):
+    - Unit basis: treat ALL quantities in this table as for ONE (1.0) kilometre of roadway ONLY.
+    - Use road_json only for cross-section/context (lane count, shoulder width, ancillary works, drainage type, quality level, etc.).
+      Do NOT use road_json.length_km to scale quantities up to the full project length.
+    - If you compute any “total project quantity” using road_json.length_km, you MUST convert it back to per-km before output:
+      per_km_quantity = total_quantity / road_json.length_km
+    - Do NOT include segment count or project-total quantities anywhere. Output per-km quantities only.
+    - If a quantity depends on area/volume, assume a 1 km segment length with the same cross-section implied by road_json.
+
+
+    IMPORTANT:
+    Return ONLY a markdown table.
+    Do NOT include any text before or after the table.
+    The table MUST have exactly six columns with the following headers:
+    | Phase number | Milestone name | Activity ID | Activity name | Materials | Quantity/Unit |
+
+    RULES (STRICT):
+    - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+    - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the activities table.
+    - Provide one row per activity.
+    - An activity may require multiple materials.
+      If multiple materials are required, list them in the Materials cell separated by a semicolon ";".
+      List the corresponding quantities in the Quantity/Unit cell in the SAME order, also separated by ";".
+      Example:
+      - Materials: Subbase; Base course; Prime coat
+      - Quantity/Unit: 1200 m3; 900 m3; 800 L
+    - Only include physical road construction materials (e.g., subbase, base, asphalt, bitumen, prime coat, tack coat,
+      geotextile, concrete, rebar, pipes/culverts, aggregates, sand, cement, etc.).
+    - If an activity does not require physical road materials (e.g., initiation, design, approvals, permitting, surveying,
+      traffic management planning, QA documentation, handover paperwork, etc.), then set:
+      - Materials = N/A
+      - Quantity/Unit = N/A
+    - Use practical units where possible (m3, m2, ton, kg, L, m, pcs).
+    - If exact quantities cannot be derived from the available road_json fields, provide a realistic estimate consistent
+      with typical practice and tie it to the road scope (length, lanes, shoulders, drainage, sidewalks, etc.).
+    - Do NOT invent unrelated materials or equipment-only items (e.g., "excavator", "roller fuel", "labor") as materials.
+
+  expected_output: >
+    A markdown table that displays:
+    | Phase number | Milestone name | Activity ID | Activity name | Materials | Quantity/Unit |
+
+  agent: project_manager
+  output_file: output/project_activity_materials.md
+
+# estimate_resources:
+#   description: >
+#     {activities_md}
+
+#     Using the activities produced in project_activities_phased.md as the ONLY source of truth,
+#     identify the labor crew/resource types required for each activity.
+
+#     IMPORTANT:
+#     Return ONLY a markdown table.
+#     Do NOT include any text before or after the table.
+#     The table MUST have exactly six columns with the following headers:
+#     | Phase number | Milestone name | Activity ID | Activity name | Crew types | Major equipment (types) |
+
+#     RULES (STRICT):
+#     - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+#     - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the activities table.
+#     - Provide one row per activity.
+#     - "Crew types" must list the practical on-site crew categories and key roles (types only, no headcounts).
+#       Examples: Site engineer; Survey crew; Earthworks crew; Drainage crew; Formwork crew; Rebar crew;
+#       Concrete crew; Asphalt paving crew; Traffic management crew; QA/QC inspector.
+#     - "Major equipment (types)" must list only major plant/equipment categories where applicable (types only).
+#       Examples: Excavator; Bulldozer; Grader; Loader; Dump trucks; Compactor/roller; Water truck;
+#       Asphalt paver; Asphalt distributor/sprayer; Concrete mixer truck; Concrete pump; Crane.
+#     - If multiple crew types are needed, list them in the Crew types cell separated by a semicolon ";".
+#       If multiple equipment types are needed, list them in the Major equipment cell separated by ";".
+#     - If an activity is administrative/inspection/documentation-only and does not require field crews/equipment,
+#       then set:
+#       - Crew types = N/A
+#       - Major equipment (types) = N/A
+#     - Do NOT include materials in this table.
+#     - Do NOT include quantities, durations, productivity rates, or costs.
+
+#   expected_output: >
+#     A markdown table that displays:
+#     | Phase number | Milestone name | Activity ID | Activity name | Crew types | Major equipment (types) |
+
+#   agent: resource_manager
+#   output_file: output/project_activity_resources.md
+
+estimate_resources:
+  description: >
+    
+
+    Using {activities_md} and {road_json} as the ONLY source of truth,
+    identify the labor crew types required for each activity AND describe their typical
+    role composition.
+
+    IMPORTANT:
+    Return ONLY a markdown table.
+    Do NOT include any text before or after the table.
+    The table MUST have exactly seven columns with the following headers:
+    | Phase number | Milestone name | Activity ID | Activity name | Crew types | Crew composition (roles) | Major equipment (types) |
+
+    RULES (STRICT):
+    - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+    - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the activities table.
+    - Provide one row per activity.
+    - "Crew types" must list the high-level crew category (types only).
+      Examples: Earthworks crew; Drainage crew; Subbase crew; Asphalt paving crew; QA/QC crew.
+    - "Crew composition (roles)" must list the typical roles that make up the crew,
+      separated by a semicolon ";", without quantities.
+      Examples:
+        Excavator operator; Bulldozer operator; General laborers; Foreman
+        Surveyor; Assistant surveyor; Site engineer
+    - The listed roles must be realistic and consistent with standard road construction practice.
+    - "Major equipment (types)" must list only major plant/equipment categories (types only),
+      separated by a semicolon ";".
+    - If an activity is administrative, inspection, or documentation-only, then set:
+      - Crew types = N/A
+      - Crew composition (roles) = N/A
+      - Major equipment (types) = N/A
+    - Do NOT include materials, quantities, durations, or costs.
+
+
+  expected_output: >
+    A markdown table that displays:
+    | Phase number | Milestone name | Activity ID | Activity name | Crew types | Crew composition (roles) | Major equipment (types) |
+    
+  output_file: output/project_activity_resources.md
+
+  agent: project_manager
+
+
+estimate_productivity_rates:
+  description: >
+
+    Using the project_activity_resources table above as the ONLY source of truth,
+    estimate realistic productivity RATES (production per hour) for each activity,
+    specifically for:
+    (1) Crew types,
+    (2) Crew composition (roles),
+    (3) Major equipment (types).
+
+    IMPORTANT:
+    Return ONLY a markdown table.
+    Do NOT include any text before or after the table.
+    The table MUST have exactly nine columns with the following headers:
+    | Phase number | Milestone name | Activity ID | Activity name | Productivity unit | Crew types rate (unit/hr) | Crew composition rate (unit/hr) | Major equipment rate (unit/hr) | Notes/assumptions |
+
+    RULES (STRICT):
+    - Do NOT change, add, remove, rename, split, or reorder any phases, milestones, or activities.
+    - Phase number, Milestone name, Activity ID, and Activity name MUST exactly match the input table.
+    - Provide exactly one row per activity (including SUPER_START and SUPER_FINISH if present).
+    - Use the input row’s Crew types / Crew composition (roles) / Major equipment (types) as context only.
+      Do NOT invent new crew types, roles, or equipment.
+    - Rates must be numeric (decimals allowed) and expressed per hour for ONE crew set working normally.
+
+    PRODUCTIVITY UNIT SELECTION (MANDATORY):
+    Choose ONE "Productivity unit" per activity based on the activity nature:
+    - Clearing/grubbing, excavation, backfill (bulk earthworks) => m3/hr
+    - Grading/compaction/base/subgrade work => m2/hr
+    - Side drains, pipes, culverts (linear drainage install) => m/hr
+    - Asphalt/base placement where mass is typical => t/hr
+      (If the activity is clearly area-based finishing/compaction, you may use m2/hr instead.)
+    - Sidewalks/footpaths/medians concrete flatwork => m2/hr
+    - Curbs (linear) => m/hr
+    - Road markings => m/hr
+    - Signage installation => signs/hr
+    - Street light poles installation => poles/hr
+    - Electrical wiring connections => connections/hr
+    - QA/QC inspections/checks => inspections/hr
+    - Walkthrough/handover/admin/dummy nodes => N/A
+
+    HOW TO PRODUCE THE THREE RATES (MANDATORY):
+    - Crew types rate (unit/hr):
+      A realistic field production rate for the crew category executing this activity
+      under normal conditions (not best-case).
+    - Crew composition rate (unit/hr):
+      A realistic field production rate implied by the listed role mix (roles only, no quantities given).
+      If the role mix looks incomplete for the activity, reduce the rate accordingly.
+    - Major equipment rate (unit/hr):
+      A realistic production rate governed by the listed major equipment types.
+      If equipment listed is the main bottleneck, this rate should be the lowest of the three.
+
+    CONSISTENCY RULES (MANDATORY):
+    - All three rates MUST use the same "Productivity unit" for the row.
+    - Rates must be plausible and internally consistent:
+      Typically: Major equipment rate <= Crew composition rate <= Crew types rate
+      (If you break this pattern, explain why in Notes/assumptions.)
+    - Do NOT include durations, quantities, costs, or material quantities.
+
+    SPECIAL CASES (MANDATORY):
+    - If Crew types = N/A OR the activity is SUPER_START / SUPER_FINISH:
+      - Productivity unit = N/A
+      - Crew types rate (unit/hr) = N/A
+      - Crew composition rate (unit/hr) = N/A
+      - Major equipment rate (unit/hr) = N/A
+      - Notes/assumptions = "Non-production / dummy node"
+    - For QA/QC activities:
+      - Use inspections/hr as the unit (unless density testing is clearly “tests/hr”)
+      - Major equipment rate (unit/hr) should be N/A or a low value consistent with simple test kits
+      - Notes must clarify the inspection/testing nature.
+
+    NOTES/ASSUMPTIONS RULES:
+    - Maximum one short sentence.
+    - Mention only the dominant driver/constraint (e.g., "Equipment governs output", "Manual finishing limits pace").
+    - No extra formatting.
+
+  expected_output: >
+    A markdown table with exactly nine columns:
+    | Phase number | Milestone name | Activity ID | Activity name | Productivity unit |
+    | Crew types rate (unit/hr) | Crew composition rate (unit/hr) | Major equipment rate (unit/hr) |
+    | Notes/assumptions |
+
+  output_file: output/project_activity_productivity_rates.md
+
+  agent: project_manager
+
+
+
+
+phase_resources:
+  description: >
+    Run the phase_resources_by_length tool now.
+    Do not write any table. Just run the tool.
+  expected_output: >
+    output/project_activity_resources_phased.md is created.
+  agent: project_manager
+ 
+
+phase_materials:
+  description: >
+    Run the phase_materials_by_length tool now.
+    Do not write any table. Just run the tool.
+  expected_output: >
+    output/project_activity_materials_phased.md is created.
+  agent: project_manager
+
+
+
+combine_dependencies_durations:
+  description: >
+    You MUST call the tool "combine_dependency_and_duration_tables_tool" exactly once with:
+    - dependency_md_path: "output/project_dependencies.md"
+    - duration_md_path: "output/project_activity_durations.md"
+    - output_md_path: "output/project_dependencies_durations_combined.md"
+
+    Return ONLY the tool's success message (one line).
+
+  expected_output: >
+    A one-line tool result confirming the combined dependency+duration file was written.
+
+  agent: project_manager
+
+
+CPM_table:
+  description: >
+    You MUST call the tool "compute_cpm_table" exactly once with:
+    - input_md_path: "output/project_dependencies_durations_combined.md"
+    - output_md_path: "output/project_CPM_table.md"
+
+    Return ONLY the tool's success message (one line). Do not print the CPM table.
+
+  expected_output: >
+    A one-line tool result confirming the CPM file was written.
+
+  agent: project_manager
+
+
+
+
+
+draft_network_diagram:
+  context:
+  - CPM_table
+  description: >
+    Using output/project_CPM_table.md as the only source of truth:
+
+    1) Call the tool "generate_dot_from_cpm" to generate
+       output/project_network_diagram.dot
+    2) Call the tool "render_dot_to_svg" to render
+       output/project_network_diagram.svg
+
+    Do not manually write DOT text or attempt rendering yourself.
+
+  expected_output: >
+    An SVG network diagram rendered from the CPM-based DOT file.
+
+  agent: project_manager
+
+
+check_combined_schedule:
+  description: >
+    If you have received the project_dependencies_durations_combined markdown table, then return an output file saying yes
+
+
+  expected_output: >
+    A amrkdown message with the word yes
+
+  agent: project_manager
+  output_file: output/success.md

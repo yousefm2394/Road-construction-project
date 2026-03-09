@@ -1,29 +1,24 @@
-| Phase number | Milestone name                        | Activity ID  | Activity name                                           |
-|--------------|---------------------------------------|--------------|--------------------------------------------------------|
-| 1            | Earthworks                            | P1-A00       | SUPER_START                                            |
-| 1            | Earthworks                            | P1-A01       | Clear site of topsoil and vegetation                   |
-| 1            | Earthworks                            | P1-A02       | Excavate to required depth for roadbed                 |
-| 1            | Earthworks                            | P1-A03       | Grade the terrain to establish drainage slopes         |
-| 1            | Earthworks                            | P1-A04       | Compact subgrade to required density                   |
-| 1            | Earthworks                            | P1-A05       | Set out and prepare right-of-way borders               |
-| 2            | Drainage installation                 | P2-A01       | Outline locations for side drains                       |
-| 2            | Drainage installation                 | P2-A02       | Trench excavation for side drains                       |
-| 2            | Drainage installation                 | P2-A03       | Install side drains and connect with existing systems  |
-| 2            | Drainage installation                 | P2-A04       | Backfill around side drains and compact                 |
-| 3            | Pavement sub-base                     | P3-A01       | Place sub-base materials in layers                      |
-| 3            | Pavement sub-base                     | P3-A02       | Compact sub-base to meet specifications                 |
-| 4            | Pavement installation                 | P4-A01       | Install base asphalt layer                              |
-| 4            | Pavement installation                 | P4-A02       | Spread and compact intermediate asphalt layer           |
-| 4            | Pavement installation                 | P4-A03       | Place surface asphalt layer and finish                  |
-| 5            | Sidewalks and curbs                   | P5-A01       | Install curbs along the roadside                        |
-| 5            | Sidewalks and curbs                   | P5-A02       | Construct sidewalks with proper materials and dimensions |
-| 6            | Signage and road markings             | P6-A01       | Erect traffic signs at designated locations             |
-| 6            | Signage and road markings             | P6-A02       | Apply road markings as per regulations                  |
-| 7            | QA/QC (Quality Assurance/Quality Control) | P7-A01    | Conduct inspections on earthworks                       |
-| 7            | QA/QC (Quality Assurance/Quality Control) | P7-A02    | Inspect and test drainage system functionality          |
-| 7            | QA/QC (Quality Assurance/Quality Control) | P7-A03    | Test pavement layers for compliance                     |
-| 8            | Finishing works                        | P8-A01       | Clean up site and remove excess materials                |
-| 8            | Finishing works                        | P8-A02       | Landscape disturbed areas and restore vegetation         |
-| 9            | Handover                              | P9-A01       | Compile final documentation for handover                |
-| 9            | Handover                              | P9-A02       | Conduct final inspection with relevant authorities       |
-| 9            | Handover                              | P9-A99       | SUPER_FINISH                                           |
+| Phase number | Milestone name            | Activity ID   | Activity name                               |
+|--------------|---------------------------|---------------|---------------------------------------------|
+| 1            | Earthworks                | P1-A00        | SUPER_START                                 |
+| 1            | Earthworks                | P1-A01        | Site clearance and grubbing                 |
+| 1            | Earthworks                | P1-A02        | Excavation for subgrade                     |
+| 1            | Earthworks                | P1-A03        | Compaction of subgrade material              |
+| 1            | Earthworks                | P1-A04        | Removal of unsuitable materials              |
+| 2            | Drainage installation     | P2-A01        | Excavation for side drains                  |
+| 2            | Drainage installation     | P2-A02        | Installation of side drains                  |
+| 2            | Drainage installation     | P2-A03        | Backfilling around side drains                |
+| 3            | Subbase preparation       | P3-A01        | Placement of subbase material                |
+| 3            | Subbase preparation       | P3-A02        | Compaction of subbase material               |
+| 4            | Pavement layer 1          | P4-A01        | Placement of base course                     |
+| 4            | Pavement layer 1          | P4-A02        | Compaction of base course                    |
+| 5            | Pavement layer 2          | P5-A01        | Placement of surface course                  |
+| 5            | Pavement layer 2          | P5-A02        | Compaction of surface course                 |
+| 6            | Sidewalk and curb works   | P6-A01        | Excavation for sidewalks                     |
+| 6            | Sidewalk and curb works   | P6-A02        | Placement of sidewalk materials              |
+| 6            | Sidewalk and curb works   | P6-A03        | Installation of curbs                        |
+| 7            | Signage and markings      | P7-A01        | Installation of road signage                 |
+| 7            | Signage and markings      | P7-A02        | Application of road markings                 |
+| 8            | Quality Assurance/Control  | P8-A01        | Quality inspection of all completed works    |
+| 9            | Handover                  | P9-A01        | Final inspection and documentation           |
+| 9            | Handover                  | P9-A99        | SUPER_FINISH                                |

@@ -29,422 +29,337 @@ digraph CPM {
     <TD><FONT COLOR="white">ES: 0</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P1-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Clear site of topsoil and vegetation</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Site clearance and grubbing</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 2</FONT></TD>
+    <TD><FONT COLOR="white">EF: 7</FONT></TD>
   </TR>
   <TR>
     <TD><FONT COLOR="white">LS: 0</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 2</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 7d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 7</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P1-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 2</FONT></TD>
+    <TD><FONT COLOR="white">ES: 7</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P1-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Excavate to required depth for roadbed</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Excavation for subgrade</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 7</FONT></TD>
+    <TD><FONT COLOR="white">EF: 17</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 2</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 7</FONT></TD>
+    <TD><FONT COLOR="white">LS: 7</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 17</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P1-A03" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 7</FONT></TD>
+    <TD><FONT COLOR="white">ES: 17</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P1-A03</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Grade the terrain to establish drainage slopes</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of subgrade material</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 11</FONT></TD>
+    <TD><FONT COLOR="white">EF: 22</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 7</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 11</FONT></TD>
+    <TD><FONT COLOR="white">LS: 17</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 22</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P1-A04" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 11</FONT></TD>
+    <TD><FONT COLOR="white">ES: 22</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P1-A04</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Compact subgrade to required density</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Removal of unsuitable materials</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 14</FONT></TD>
+    <TD><FONT COLOR="white">EF: 25</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 11</FONT></TD>
+    <TD><FONT COLOR="white">LS: 22</FONT></TD>
     <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 14</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P1-A05" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 14</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S01-P1-A05</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Set out and prepare right-of-way borders</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 16</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 14</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 16</FONT></TD>
+    <TD><FONT COLOR="white">LF: 25</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P2-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 16</FONT></TD>
+    <TD><FONT COLOR="white">ES: 25</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P2-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Outline locations for side drains</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Excavation for side drains</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 17</FONT></TD>
+    <TD><FONT COLOR="white">EF: 30</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 16</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 17</FONT></TD>
+    <TD><FONT COLOR="white">LS: 25</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 30</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P2-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 17</FONT></TD>
+    <TD><FONT COLOR="white">ES: 30</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P2-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Trench excavation for side drains</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Installation of side drains</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 20</FONT></TD>
+    <TD><FONT COLOR="white">EF: 38</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 17</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 20</FONT></TD>
+    <TD><FONT COLOR="white">LS: 30</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 8d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 38</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P2-A03" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 20</FONT></TD>
+    <TD><FONT COLOR="white">ES: 38</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P2-A03</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Install side drains and connect with existing systems</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Backfilling around side drains</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 24</FONT></TD>
+    <TD><FONT COLOR="white">EF: 42</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 20</FONT></TD>
+    <TD><FONT COLOR="white">LS: 38</FONT></TD>
     <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 24</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P2-A04" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 24</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S01-P2-A04</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Backfill around side drains and compact</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 26</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 24</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 26</FONT></TD>
+    <TD><FONT COLOR="white">LF: 42</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P3-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 26</FONT></TD>
+    <TD><FONT COLOR="white">ES: 42</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P3-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Place sub-base materials in layers</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of subbase material</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 29</FONT></TD>
+    <TD><FONT COLOR="white">EF: 49</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 26</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 29</FONT></TD>
+    <TD><FONT COLOR="white">LS: 42</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 7d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 49</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P3-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 29</FONT></TD>
+    <TD><FONT COLOR="white">ES: 49</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P3-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Compact sub-base to meet specifications</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of subbase material</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 31</FONT></TD>
+    <TD><FONT COLOR="white">EF: 54</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 29</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 31</FONT></TD>
+    <TD><FONT COLOR="white">LS: 49</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 54</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P4-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 31</FONT></TD>
+    <TD><FONT COLOR="white">ES: 54</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P4-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Install base asphalt layer</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of base course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 36</FONT></TD>
+    <TD><FONT COLOR="white">EF: 64</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 31</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 36</FONT></TD>
+    <TD><FONT COLOR="white">LS: 54</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 64</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P4-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 36</FONT></TD>
+    <TD><FONT COLOR="white">ES: 64</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S01-P4-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Spread and compact intermediate asphalt layer</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of base course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 40</FONT></TD>
+    <TD><FONT COLOR="white">EF: 69</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 36</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 40</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P4-A03" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 40</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S01-P4-A03</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Place surface asphalt layer and finish</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 46</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 40</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 6d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 46</FONT></TD>
+    <TD><FONT COLOR="white">LS: 64</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 69</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P5-A01" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
+<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="black">ES: 46</FONT></TD>
+    <TD><FONT COLOR="white">ES: 69</FONT></TD>
     <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S01-P5-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Install curbs along the roadside</FONT>
+      <B><FONT COLOR="white" POINT-SIZE="16">S01-P5-A01</FONT></B><BR/>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of surface course</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 49</FONT></TD>
+    <TD><FONT COLOR="white">EF: 79</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 61</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 64</FONT></TD>
+    <TD><FONT COLOR="white">LS: 69</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 79</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P5-A02" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
+<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="black">ES: 49</FONT></TD>
+    <TD><FONT COLOR="white">ES: 79</FONT></TD>
     <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S01-P5-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Construct sidewalks with proper materials and dimensions</FONT>
+      <B><FONT COLOR="white" POINT-SIZE="16">S01-P5-A02</FONT></B><BR/>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of surface course</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 53</FONT></TD>
+    <TD><FONT COLOR="white">EF: 84</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 64</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 68</FONT></TD>
+    <TD><FONT COLOR="white">LS: 79</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 84</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P6-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 53</FONT></TD>
+    <TD><FONT COLOR="black">ES: 84</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P6-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Erect traffic signs at designated locations</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Excavation for sidewalks</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 55</FONT></TD>
+    <TD><FONT COLOR="black">EF: 89</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 68</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 70</FONT></TD>
+    <TD><FONT COLOR="black">LS: 114</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 119</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P6-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 55</FONT></TD>
+    <TD><FONT COLOR="black">ES: 89</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P6-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Apply road markings as per regulations</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Placement of sidewalk materials</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 57</FONT></TD>
+    <TD><FONT COLOR="black">EF: 94</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 70</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 72</FONT></TD>
+    <TD><FONT COLOR="black">LS: 119</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 124</FONT></TD>
+  </TR>
+</TABLE>
+>];
+  "S01-P6-A03" [label=<
+<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
+  <TR>
+    <TD><FONT COLOR="black">ES: 94</FONT></TD>
+    <TD>
+      <B><FONT COLOR="black" POINT-SIZE="16">S01-P6-A03</FONT></B><BR/>
+      <FONT COLOR="black" POINT-SIZE="10">Installation of curbs</FONT>
+    </TD>
+    <TD><FONT COLOR="black">EF: 98</FONT></TD>
+  </TR>
+  <TR>
+    <TD><FONT COLOR="black">LS: 124</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 4d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 128</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P7-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 57</FONT></TD>
+    <TD><FONT COLOR="black">ES: 98</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P7-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Conduct inspections on earthworks</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Installation of road signage</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 58</FONT></TD>
+    <TD><FONT COLOR="black">EF: 101</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 72</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 73</FONT></TD>
+    <TD><FONT COLOR="black">LS: 128</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 131</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P7-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 58</FONT></TD>
+    <TD><FONT COLOR="black">ES: 101</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P7-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Inspect and test drainage system functionality</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Application of road markings</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 59</FONT></TD>
+    <TD><FONT COLOR="black">EF: 104</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 73</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 74</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P7-A03" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
-  <TR>
-    <TD><FONT COLOR="black">ES: 59</FONT></TD>
-    <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S01-P7-A03</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Test pavement layers for compliance</FONT>
-    </TD>
-    <TD><FONT COLOR="black">EF: 60</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="black">LS: 74</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 75</FONT></TD>
+    <TD><FONT COLOR="black">LS: 131</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 134</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P8-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 60</FONT></TD>
+    <TD><FONT COLOR="black">ES: 104</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P8-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Clean up site and remove excess materials</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Quality inspection of all completed works</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 62</FONT></TD>
+    <TD><FONT COLOR="black">EF: 108</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 75</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 77</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P8-A02" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
-  <TR>
-    <TD><FONT COLOR="black">ES: 62</FONT></TD>
-    <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S01-P8-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Landscape disturbed areas and restore vegetation</FONT>
-    </TD>
-    <TD><FONT COLOR="black">EF: 65</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="black">LS: 77</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 80</FONT></TD>
+    <TD><FONT COLOR="black">LS: 134</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 4d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 138</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S01-P9-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 65</FONT></TD>
+    <TD><FONT COLOR="black">ES: 108</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S01-P9-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Compile final documentation for handover</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Final inspection and documentation</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 66</FONT></TD>
+    <TD><FONT COLOR="black">EF: 113</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 80</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 81</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S01-P9-A02" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
-  <TR>
-    <TD><FONT COLOR="black">ES: 66</FONT></TD>
-    <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S01-P9-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Conduct final inspection with relevant authorities</FONT>
-    </TD>
-    <TD><FONT COLOR="black">EF: 67</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="black">LS: 81</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 82</FONT></TD>
+    <TD><FONT COLOR="black">LS: 138</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 143</FONT></TD>
   </TR>
 </TABLE>
 >];
@@ -454,439 +369,354 @@ digraph CPM {
     <TD><FONT COLOR="black">ES: 0</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P1-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Clear site of topsoil and vegetation</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Site clearance and grubbing</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 2</FONT></TD>
+    <TD><FONT COLOR="black">EF: 7</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 15</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 17</FONT></TD>
+    <TD><FONT COLOR="black">LS: 30</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 7d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 37</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P1-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 2</FONT></TD>
+    <TD><FONT COLOR="black">ES: 7</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P1-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Excavate to required depth for roadbed</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Excavation for subgrade</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 7</FONT></TD>
+    <TD><FONT COLOR="black">EF: 17</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 17</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 22</FONT></TD>
+    <TD><FONT COLOR="black">LS: 37</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 47</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P1-A03" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 7</FONT></TD>
+    <TD><FONT COLOR="black">ES: 17</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P1-A03</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Grade the terrain to establish drainage slopes</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Compaction of subgrade material</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 11</FONT></TD>
+    <TD><FONT COLOR="black">EF: 22</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 22</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 26</FONT></TD>
+    <TD><FONT COLOR="black">LS: 47</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 52</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P1-A04" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 11</FONT></TD>
+    <TD><FONT COLOR="black">ES: 22</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P1-A04</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Compact subgrade to required density</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Removal of unsuitable materials</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 14</FONT></TD>
+    <TD><FONT COLOR="black">EF: 25</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 26</FONT></TD>
+    <TD><FONT COLOR="black">LS: 52</FONT></TD>
     <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 29</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P1-A05" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
-  <TR>
-    <TD><FONT COLOR="black">ES: 14</FONT></TD>
-    <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S02-P1-A05</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Set out and prepare right-of-way borders</FONT>
-    </TD>
-    <TD><FONT COLOR="black">EF: 16</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="black">LS: 29</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 31</FONT></TD>
+    <TD><FONT COLOR="black">LF: 55</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P2-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 16</FONT></TD>
+    <TD><FONT COLOR="black">ES: 25</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P2-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Outline locations for side drains</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Excavation for side drains</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 17</FONT></TD>
+    <TD><FONT COLOR="black">EF: 30</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 31</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 32</FONT></TD>
+    <TD><FONT COLOR="black">LS: 55</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 60</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P2-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 17</FONT></TD>
+    <TD><FONT COLOR="black">ES: 30</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P2-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Trench excavation for side drains</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Installation of side drains</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 20</FONT></TD>
+    <TD><FONT COLOR="black">EF: 38</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 32</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 35</FONT></TD>
+    <TD><FONT COLOR="black">LS: 60</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 8d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 68</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P2-A03" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 20</FONT></TD>
+    <TD><FONT COLOR="black">ES: 38</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P2-A03</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Install side drains and connect with existing systems</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Backfilling around side drains</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 24</FONT></TD>
+    <TD><FONT COLOR="black">EF: 42</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 35</FONT></TD>
+    <TD><FONT COLOR="black">LS: 68</FONT></TD>
     <TD><FONT COLOR="black">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 39</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P2-A04" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
-  <TR>
-    <TD><FONT COLOR="black">ES: 24</FONT></TD>
-    <TD>
-      <B><FONT COLOR="black" POINT-SIZE="16">S02-P2-A04</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Backfill around side drains and compact</FONT>
-    </TD>
-    <TD><FONT COLOR="black">EF: 26</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="black">LS: 39</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 41</FONT></TD>
+    <TD><FONT COLOR="black">LF: 72</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P3-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 31</FONT></TD>
+    <TD><FONT COLOR="black">ES: 54</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P3-A01</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Place sub-base materials in layers</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Placement of subbase material</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 34</FONT></TD>
+    <TD><FONT COLOR="black">EF: 61</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 41</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 44</FONT></TD>
+    <TD><FONT COLOR="black">LS: 72</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 7d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 79</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P3-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="white">
   <TR>
-    <TD><FONT COLOR="black">ES: 34</FONT></TD>
+    <TD><FONT COLOR="black">ES: 61</FONT></TD>
     <TD>
       <B><FONT COLOR="black" POINT-SIZE="16">S02-P3-A02</FONT></B><BR/>
-      <FONT COLOR="black" POINT-SIZE="10">Compact sub-base to meet specifications</FONT>
+      <FONT COLOR="black" POINT-SIZE="10">Compaction of subbase material</FONT>
     </TD>
-    <TD><FONT COLOR="black">EF: 36</FONT></TD>
+    <TD><FONT COLOR="black">EF: 66</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="black">LS: 44</FONT></TD>
-    <TD><FONT COLOR="black">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="black">LF: 46</FONT></TD>
+    <TD><FONT COLOR="black">LS: 79</FONT></TD>
+    <TD><FONT COLOR="black">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="black">LF: 84</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P4-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 46</FONT></TD>
+    <TD><FONT COLOR="white">ES: 84</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P4-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Install base asphalt layer</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of base course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 51</FONT></TD>
+    <TD><FONT COLOR="white">EF: 94</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 46</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 51</FONT></TD>
+    <TD><FONT COLOR="white">LS: 84</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 94</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P4-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 51</FONT></TD>
+    <TD><FONT COLOR="white">ES: 94</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P4-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Spread and compact intermediate asphalt layer</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of base course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 55</FONT></TD>
+    <TD><FONT COLOR="white">EF: 99</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 51</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 55</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P4-A03" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 55</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S02-P4-A03</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Place surface asphalt layer and finish</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 61</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 55</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 6d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 61</FONT></TD>
+    <TD><FONT COLOR="white">LS: 94</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 99</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P5-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 61</FONT></TD>
+    <TD><FONT COLOR="white">ES: 99</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P5-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Install curbs along the roadside</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of surface course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 64</FONT></TD>
+    <TD><FONT COLOR="white">EF: 109</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 61</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 64</FONT></TD>
+    <TD><FONT COLOR="white">LS: 99</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 10d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 109</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P5-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 64</FONT></TD>
+    <TD><FONT COLOR="white">ES: 109</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P5-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Construct sidewalks with proper materials and dimensions</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Compaction of surface course</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 68</FONT></TD>
+    <TD><FONT COLOR="white">EF: 114</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 64</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 68</FONT></TD>
+    <TD><FONT COLOR="white">LS: 109</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 114</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P6-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 68</FONT></TD>
+    <TD><FONT COLOR="white">ES: 114</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P6-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Erect traffic signs at designated locations</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Excavation for sidewalks</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 70</FONT></TD>
+    <TD><FONT COLOR="white">EF: 119</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 68</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 70</FONT></TD>
+    <TD><FONT COLOR="white">LS: 114</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 119</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P6-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 70</FONT></TD>
+    <TD><FONT COLOR="white">ES: 119</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P6-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Apply road markings as per regulations</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Placement of sidewalk materials</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 72</FONT></TD>
+    <TD><FONT COLOR="white">EF: 124</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 70</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 72</FONT></TD>
+    <TD><FONT COLOR="white">LS: 119</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 124</FONT></TD>
+  </TR>
+</TABLE>
+>];
+  "S02-P6-A03" [label=<
+<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
+  <TR>
+    <TD><FONT COLOR="white">ES: 124</FONT></TD>
+    <TD>
+      <B><FONT COLOR="white" POINT-SIZE="16">S02-P6-A03</FONT></B><BR/>
+      <FONT COLOR="white" POINT-SIZE="10">Installation of curbs</FONT>
+    </TD>
+    <TD><FONT COLOR="white">EF: 128</FONT></TD>
+  </TR>
+  <TR>
+    <TD><FONT COLOR="white">LS: 124</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 128</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P7-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 72</FONT></TD>
+    <TD><FONT COLOR="white">ES: 128</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P7-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Conduct inspections on earthworks</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Installation of road signage</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 73</FONT></TD>
+    <TD><FONT COLOR="white">EF: 131</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 72</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 73</FONT></TD>
+    <TD><FONT COLOR="white">LS: 128</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 131</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P7-A02" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 73</FONT></TD>
+    <TD><FONT COLOR="white">ES: 131</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P7-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Inspect and test drainage system functionality</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Application of road markings</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 74</FONT></TD>
+    <TD><FONT COLOR="white">EF: 134</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 73</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 74</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P7-A03" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 74</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S02-P7-A03</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Test pavement layers for compliance</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 75</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 74</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 75</FONT></TD>
+    <TD><FONT COLOR="white">LS: 131</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 134</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P8-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 75</FONT></TD>
+    <TD><FONT COLOR="white">ES: 134</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P8-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Clean up site and remove excess materials</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Quality inspection of all completed works</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 77</FONT></TD>
+    <TD><FONT COLOR="white">EF: 138</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 75</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 2d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 77</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P8-A02" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 77</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S02-P8-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Landscape disturbed areas and restore vegetation</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 80</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 77</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 3d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 80</FONT></TD>
+    <TD><FONT COLOR="white">LS: 134</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 4d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 138</FONT></TD>
   </TR>
 </TABLE>
 >];
   "S02-P9-A01" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 80</FONT></TD>
+    <TD><FONT COLOR="white">ES: 138</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">S02-P9-A01</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Compile final documentation for handover</FONT>
+      <FONT COLOR="white" POINT-SIZE="10">Final inspection and documentation</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 81</FONT></TD>
+    <TD><FONT COLOR="white">EF: 143</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 80</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 81</FONT></TD>
-  </TR>
-</TABLE>
->];
-  "S02-P9-A02" [label=<
-<TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
-  <TR>
-    <TD><FONT COLOR="white">ES: 81</FONT></TD>
-    <TD>
-      <B><FONT COLOR="white" POINT-SIZE="16">S02-P9-A02</FONT></B><BR/>
-      <FONT COLOR="white" POINT-SIZE="10">Conduct final inspection with relevant authorities</FONT>
-    </TD>
-    <TD><FONT COLOR="white">EF: 82</FONT></TD>
-  </TR>
-  <TR>
-    <TD><FONT COLOR="white">LS: 81</FONT></TD>
-    <TD><FONT COLOR="white">Dur: 1d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 82</FONT></TD>
+    <TD><FONT COLOR="white">LS: 138</FONT></TD>
+    <TD><FONT COLOR="white">Dur: 5d</FONT></TD>
+    <TD><FONT COLOR="white">LF: 143</FONT></TD>
   </TR>
 </TABLE>
 >];
   "SUPER_FINISH" [label=<
 <TABLE BORDER="0" CELLBORDER="1" CELLSPACING="0" CELLPADDING="6" BGCOLOR="firebrick3">
   <TR>
-    <TD><FONT COLOR="white">ES: 82</FONT></TD>
+    <TD><FONT COLOR="white">ES: 143</FONT></TD>
     <TD>
       <B><FONT COLOR="white" POINT-SIZE="16">SUPER_FINISH</FONT></B><BR/>
       <FONT COLOR="white" POINT-SIZE="10">SUPER_FINISH</FONT>
     </TD>
-    <TD><FONT COLOR="white">EF: 82</FONT></TD>
+    <TD><FONT COLOR="white">EF: 143</FONT></TD>
   </TR>
   <TR>
-    <TD><FONT COLOR="white">LS: 82</FONT></TD>
+    <TD><FONT COLOR="white">LS: 143</FONT></TD>
     <TD><FONT COLOR="white">Dur: 0d</FONT></TD>
-    <TD><FONT COLOR="white">LF: 82</FONT></TD>
+    <TD><FONT COLOR="white">LF: 143</FONT></TD>
   </TR>
 </TABLE>
 >];
@@ -895,58 +725,46 @@ digraph CPM {
   "S01-P1-A01" -> "S01-P1-A02" [color="firebrick3" penwidth=2.8];
   "S01-P1-A02" -> "S01-P1-A03" [color="firebrick3" penwidth=2.8];
   "S01-P1-A03" -> "S01-P1-A04" [color="firebrick3" penwidth=2.8];
-  "S01-P1-A04" -> "S01-P1-A05" [color="firebrick3" penwidth=2.8];
-  "S01-P1-A05" -> "S01-P2-A01" [color="firebrick3" penwidth=2.8];
+  "S01-P1-A04" -> "S01-P2-A01" [color="firebrick3" penwidth=2.8];
   "S01-P2-A01" -> "S01-P2-A02" [color="firebrick3" penwidth=2.8];
   "S01-P2-A02" -> "S01-P2-A03" [color="firebrick3" penwidth=2.8];
-  "S01-P2-A03" -> "S01-P2-A04" [color="firebrick3" penwidth=2.8];
-  "S01-P2-A04" -> "S01-P3-A01" [color="firebrick3" penwidth=2.8];
+  "S01-P2-A03" -> "S01-P3-A01" [color="firebrick3" penwidth=2.8];
   "S01-P3-A01" -> "S01-P3-A02" [color="firebrick3" penwidth=2.8];
   "S01-P3-A02" -> "S01-P4-A01" [color="firebrick3" penwidth=2.8];
   "S01-P4-A01" -> "S01-P4-A02" [color="firebrick3" penwidth=2.8];
-  "S01-P4-A02" -> "S01-P4-A03" [color="firebrick3" penwidth=2.8];
-  "S01-P4-A03" -> "S01-P5-A01" [color="gray40" penwidth=1.2];
-  "S01-P5-A01" -> "S01-P5-A02" [color="gray40" penwidth=1.2];
+  "S01-P4-A02" -> "S01-P5-A01" [color="firebrick3" penwidth=2.8];
+  "S01-P5-A01" -> "S01-P5-A02" [color="firebrick3" penwidth=2.8];
   "S01-P5-A02" -> "S01-P6-A01" [color="gray40" penwidth=1.2];
   "S01-P6-A01" -> "S01-P6-A02" [color="gray40" penwidth=1.2];
-  "S01-P5-A02" -> "S01-P7-A01" [color="gray40" penwidth=1.2];
-  "S01-P6-A02" -> "S01-P7-A01" [color="gray40" penwidth=1.2];
+  "S01-P6-A02" -> "S01-P6-A03" [color="gray40" penwidth=1.2];
+  "S01-P6-A03" -> "S01-P7-A01" [color="gray40" penwidth=1.2];
   "S01-P7-A01" -> "S01-P7-A02" [color="gray40" penwidth=1.2];
-  "S01-P7-A02" -> "S01-P7-A03" [color="gray40" penwidth=1.2];
-  "S01-P7-A03" -> "S01-P8-A01" [color="gray40" penwidth=1.2];
-  "S01-P8-A01" -> "S01-P8-A02" [color="gray40" penwidth=1.2];
-  "S01-P7-A03" -> "S01-P9-A01" [color="gray40" penwidth=1.2];
-  "S01-P8-A02" -> "S01-P9-A01" [color="gray40" penwidth=1.2];
-  "S01-P9-A01" -> "S01-P9-A02" [color="gray40" penwidth=1.2];
+  "S01-P6-A03" -> "S01-P8-A01" [color="gray40" penwidth=1.2];
+  "S01-P7-A02" -> "S01-P8-A01" [color="gray40" penwidth=1.2];
+  "S01-P8-A01" -> "S01-P9-A01" [color="gray40" penwidth=1.2];
   "SUPER_START" -> "S02-P1-A01" [color="gray40" penwidth=1.2];
   "S02-P1-A01" -> "S02-P1-A02" [color="gray40" penwidth=1.2];
   "S02-P1-A02" -> "S02-P1-A03" [color="gray40" penwidth=1.2];
   "S02-P1-A03" -> "S02-P1-A04" [color="gray40" penwidth=1.2];
-  "S02-P1-A04" -> "S02-P1-A05" [color="gray40" penwidth=1.2];
-  "S02-P1-A05" -> "S02-P2-A01" [color="gray40" penwidth=1.2];
+  "S02-P1-A04" -> "S02-P2-A01" [color="gray40" penwidth=1.2];
   "S02-P2-A01" -> "S02-P2-A02" [color="gray40" penwidth=1.2];
   "S02-P2-A02" -> "S02-P2-A03" [color="gray40" penwidth=1.2];
-  "S02-P2-A03" -> "S02-P2-A04" [color="gray40" penwidth=1.2];
   "S01-P3-A02" -> "S02-P3-A01" [color="gray40" penwidth=1.2];
-  "S02-P2-A04" -> "S02-P3-A01" [color="gray40" penwidth=1.2];
+  "S02-P2-A03" -> "S02-P3-A01" [color="gray40" penwidth=1.2];
   "S02-P3-A01" -> "S02-P3-A02" [color="gray40" penwidth=1.2];
-  "S01-P4-A03" -> "S02-P4-A01" [color="firebrick3" penwidth=2.8];
+  "S01-P5-A02" -> "S02-P4-A01" [color="firebrick3" penwidth=2.8];
   "S02-P3-A02" -> "S02-P4-A01" [color="gray40" penwidth=1.2];
   "S02-P4-A01" -> "S02-P4-A02" [color="firebrick3" penwidth=2.8];
-  "S02-P4-A02" -> "S02-P4-A03" [color="firebrick3" penwidth=2.8];
-  "S02-P4-A03" -> "S02-P5-A01" [color="firebrick3" penwidth=2.8];
+  "S02-P4-A02" -> "S02-P5-A01" [color="firebrick3" penwidth=2.8];
   "S02-P5-A01" -> "S02-P5-A02" [color="firebrick3" penwidth=2.8];
   "S02-P5-A02" -> "S02-P6-A01" [color="firebrick3" penwidth=2.8];
   "S02-P6-A01" -> "S02-P6-A02" [color="firebrick3" penwidth=2.8];
-  "S02-P5-A02" -> "S02-P7-A01" [color="gray40" penwidth=1.2];
-  "S02-P6-A02" -> "S02-P7-A01" [color="firebrick3" penwidth=2.8];
+  "S02-P6-A02" -> "S02-P6-A03" [color="firebrick3" penwidth=2.8];
+  "S02-P6-A03" -> "S02-P7-A01" [color="firebrick3" penwidth=2.8];
   "S02-P7-A01" -> "S02-P7-A02" [color="firebrick3" penwidth=2.8];
-  "S02-P7-A02" -> "S02-P7-A03" [color="firebrick3" penwidth=2.8];
-  "S02-P7-A03" -> "S02-P8-A01" [color="firebrick3" penwidth=2.8];
-  "S02-P8-A01" -> "S02-P8-A02" [color="firebrick3" penwidth=2.8];
-  "S02-P7-A03" -> "S02-P9-A01" [color="gray40" penwidth=1.2];
-  "S02-P8-A02" -> "S02-P9-A01" [color="firebrick3" penwidth=2.8];
-  "S02-P9-A01" -> "S02-P9-A02" [color="firebrick3" penwidth=2.8];
-  "S01-P9-A02" -> "SUPER_FINISH" [color="gray40" penwidth=1.2];
-  "S02-P9-A02" -> "SUPER_FINISH" [color="firebrick3" penwidth=2.8];
+  "S02-P6-A03" -> "S02-P8-A01" [color="gray40" penwidth=1.2];
+  "S02-P7-A02" -> "S02-P8-A01" [color="firebrick3" penwidth=2.8];
+  "S02-P8-A01" -> "S02-P9-A01" [color="firebrick3" penwidth=2.8];
+  "S01-P9-A01" -> "SUPER_FINISH" [color="gray40" penwidth=1.2];
+  "S02-P9-A01" -> "SUPER_FINISH" [color="firebrick3" penwidth=2.8];
 }

@@ -1,0 +1,237 @@
+{
+  "generated_at_utc": "2026-03-09T21:27:39.298246+00:00",
+  "runs_requested": 5,
+  "workflow_mode": "both",
+  "by_workflow": {
+    "multi": {
+      "successful_runs": 5,
+      "failed_runs": 0,
+      "stats": {
+        "activities_count": {
+          "n": 5,
+          "mean": 46.8,
+          "variance": 42.56,
+          "std_dev": 6.523802572120037,
+          "min": 40.0,
+          "max": 58.0
+        },
+        "activities_count_non_super": {
+          "n": 5,
+          "mean": 44.8,
+          "variance": 42.56,
+          "std_dev": 6.523802572120037,
+          "min": 38.0,
+          "max": 56.0
+        },
+        "critical_yes_count": {
+          "n": 5,
+          "mean": 28.4,
+          "variance": 18.64,
+          "std_dev": 4.317406628984581,
+          "min": 24.0,
+          "max": 36.0
+        },
+        "tokens_total": {
+          "n": 5,
+          "mean": 29051.6,
+          "variance": 1706919.44,
+          "std_dev": 1306.4912705410625,
+          "min": 27920.0,
+          "max": 31471.0
+        },
+        "tokens_prompt": {
+          "n": 5,
+          "mean": 21355.6,
+          "variance": 597179.04,
+          "std_dev": 772.7736020336098,
+          "min": 20377.0,
+          "max": 22383.0
+        },
+        "tokens_completion": {
+          "n": 5,
+          "mean": 7696.0,
+          "variance": 506401.2,
+          "std_dev": 711.6187181349293,
+          "min": 7086.0,
+          "max": 9088.0
+        }
+      }
+    },
+    "single": {
+      "successful_runs": 5,
+      "failed_runs": 0,
+      "stats": {
+        "activities_count": {
+          "n": 5,
+          "mean": 37.2,
+          "variance": 24.96,
+          "std_dev": 4.995998398718719,
+          "min": 32.0,
+          "max": 44.0
+        },
+        "activities_count_non_super": {
+          "n": 5,
+          "mean": 35.2,
+          "variance": 24.96,
+          "std_dev": 4.995998398718719,
+          "min": 30.0,
+          "max": 42.0
+        },
+        "critical_yes_count": {
+          "n": 5,
+          "mean": 23.4,
+          "variance": 9.44,
+          "std_dev": 3.0724582991474434,
+          "min": 20.0,
+          "max": 28.0
+        },
+        "tokens_total": {
+          "n": 5,
+          "mean": 70080.4,
+          "variance": 47309520.64,
+          "std_dev": 6878.191669327048,
+          "min": 61476.0,
+          "max": 78032.0
+        },
+        "tokens_prompt": {
+          "n": 5,
+          "mean": 61538.2,
+          "variance": 38231944.96,
+          "std_dev": 6183.198602665128,
+          "min": 54388.0,
+          "max": 68956.0
+        },
+        "tokens_completion": {
+          "n": 5,
+          "mean": 8542.2,
+          "variance": 667230.56,
+          "std_dev": 816.8418206727665,
+          "min": 7088.0,
+          "max": 9496.0
+        }
+      }
+    }
+  },
+  "run_records": [
+    {
+      "run_index": 1,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "workflow_outputs\\multi",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 25,
+      "tokens_total": 29268,
+      "tokens_prompt": 21909,
+      "tokens_completion": 7359
+    },
+    {
+      "run_index": 1,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "workflow_outputs\\single",
+      "activities_count": 44,
+      "activities_count_non_super": 42,
+      "critical_yes_count": 28,
+      "tokens_total": 78032,
+      "tokens_prompt": 68956,
+      "tokens_completion": 9076
+    },
+    {
+      "run_index": 2,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "workflow_outputs\\multi",
+      "activities_count": 50,
+      "activities_count_non_super": 48,
+      "critical_yes_count": 30,
+      "tokens_total": 28633,
+      "tokens_prompt": 21547,
+      "tokens_completion": 7086
+    },
+    {
+      "run_index": 2,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "workflow_outputs\\single",
+      "activities_count": 36,
+      "activities_count_non_super": 34,
+      "critical_yes_count": 22,
+      "tokens_total": 70964,
+      "tokens_prompt": 62324,
+      "tokens_completion": 8640
+    },
+    {
+      "run_index": 3,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "workflow_outputs\\multi",
+      "activities_count": 58,
+      "activities_count_non_super": 56,
+      "critical_yes_count": 36,
+      "tokens_total": 31471,
+      "tokens_prompt": 22383,
+      "tokens_completion": 9088
+    },
+    {
+      "run_index": 3,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "workflow_outputs\\single",
+      "activities_count": 32,
+      "activities_count_non_super": 30,
+      "critical_yes_count": 20,
+      "tokens_total": 62948,
+      "tokens_prompt": 54537,
+      "tokens_completion": 8411
+    },
+    {
+      "run_index": 4,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "workflow_outputs\\multi",
+      "activities_count": 44,
+      "activities_count_non_super": 42,
+      "critical_yes_count": 27,
+      "tokens_total": 27966,
+      "tokens_prompt": 20562,
+      "tokens_completion": 7404
+    },
+    {
+      "run_index": 4,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "workflow_outputs\\single",
+      "activities_count": 32,
+      "activities_count_non_super": 30,
+      "critical_yes_count": 21,
+      "tokens_total": 61476,
+      "tokens_prompt": 54388,
+      "tokens_completion": 7088
+    },
+    {
+      "run_index": 5,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "workflow_outputs\\multi",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 24,
+      "tokens_total": 27920,
+      "tokens_prompt": 20377,
+      "tokens_completion": 7543
+    },
+    {
+      "run_index": 5,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "workflow_outputs\\single",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 26,
+      "tokens_total": 76982,
+      "tokens_prompt": 67486,
+      "tokens_completion": 9496
+    }
+  ]
+}

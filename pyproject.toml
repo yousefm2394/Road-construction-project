@@ -12,6 +12,12 @@ dependencies = [
 [project.scripts]
 kickoff = "rcp.main:kickoff"
 run_crew = "rcp.main:kickoff"
+run_multi = "rcp.main:run_multi"
+run_single = "rcp.main:run_single"
+run_both = "rcp.main:run_both"
+run_workflows = "rcp.main:cli"
+benchmark_workflows = "rcp.main:benchmark_cli"
+benchmark_10 = "rcp.main:benchmark_10"
 plot = "rcp.main:plot"
 run_with_trigger = "rcp.main:run_with_trigger"
 
