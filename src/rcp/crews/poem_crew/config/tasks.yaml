@@ -36,7 +36,7 @@ propose_milestones:
     A markdown table showing construction execution milestones starting from earthworks
     and ending with handover.
 
-  agent: senior_manager
+  agent: project_manager
   output_file: output/project_milestone.md
 
 propose_activities:
@@ -150,7 +150,7 @@ propose_activities:
     A markdown table that displays:
     Phase number | Milestone name | Activity ID | Activity name
 
-  agent: general_manager
+  agent: project_manager
   output_file: output/project_activities.md
 
 phase_project_activities:
@@ -170,7 +170,7 @@ phase_project_activities:
     A phased project activity list saved as output/project_activities_phased.md,
     with segment-aware Phase numbers and Activity IDs.
 
-  agent: phasing_manager
+  agent: project_manager
 
 
 
@@ -237,7 +237,7 @@ sequencing_task:
   expected_output: >
     A markdown table to be outputted from the tool
 
-  agent: dependency_manager
+  agent: project_manager
 
 
 
@@ -410,7 +410,7 @@ estimate_durations:
     with an additional column:
     | Duration (days) |
 
-  agent: duration_manager
+  agent: project_manager
   output_file: output/project_activity_durations.md
 
 
@@ -424,7 +424,7 @@ estimate_durations_phased:
   expected_output: >
     A markdown table to be outputted from the tool phase_by_duration
 
-  agent: duration_manager
+  agent: project_manager
 
 estimate_materials:
   description: >
@@ -477,7 +477,7 @@ estimate_materials:
     A markdown table that displays:
     | Phase number | Milestone name | Activity ID | Activity name | Materials | Quantity/Unit |
 
-  agent: materials_manager
+  agent: project_manager
   output_file: output/project_activity_materials.md
 
 # estimate_resources:
@@ -560,7 +560,7 @@ estimate_resources:
     
   output_file: output/project_activity_resources.md
 
-  agent: resource_manager
+  agent: project_manager
 
 
 estimate_productivity_rates:
@@ -646,7 +646,7 @@ estimate_productivity_rates:
 
   output_file: output/project_activity_productivity_rates.md
 
-  agent: productivity_agent
+  agent: project_manager
 
 
 
@@ -657,7 +657,7 @@ phase_resources:
     Do not write any table. Just run the tool.
   expected_output: >
     output/project_activity_resources_phased.md is created.
-  agent: resource_manager
+  agent: project_manager
  
 
 phase_materials:
@@ -666,11 +666,27 @@ phase_materials:
     Do not write any table. Just run the tool.
   expected_output: >
     output/project_activity_materials_phased.md is created.
-  agent: resource_manager
+  agent: project_manager
 
+
+combine_dependencies_durations:
+  description: >
+    You MUST call the tool "combine_dependency_and_duration_tables_tool" exactly once with:
+    - dependency_md_path: "output/project_dependencies.md"
+    - duration_md_path: "output/project_activity_durations.md"
+    - output_md_path: "output/project_dependencies_durations_combined.md"
+
+    Return ONLY the tool's success message (one line).
+
+  expected_output: >
+    A one-line tool result confirming the combined dependency+duration file was written.
+
+  agent: project_manager
 
 
 CPM_table:
+  context:
+  - combine_dependencies_durations
   description: >
     You MUST call the tool "compute_cpm_table" exactly once with:
     - input_md_path: "output/project_dependencies_durations_combined.md"
@@ -681,9 +697,7 @@ CPM_table:
   expected_output: >
     A one-line tool result confirming the CPM file was written.
 
-  agent: network_manager
-
-
+  agent: project_manager
 
 
 
@@ -703,7 +717,7 @@ draft_network_diagram:
   expected_output: >
     An SVG network diagram rendered from the CPM-based DOT file.
 
-  agent: drafting_manager
+  agent: project_manager
 
 
 check_combined_schedule:
@@ -714,5 +728,7 @@ check_combined_schedule:
   expected_output: >
     A amrkdown message with the word yes
 
-  agent: network_manager
+  agent: project_manager
   output_file: output/success.md
+
+

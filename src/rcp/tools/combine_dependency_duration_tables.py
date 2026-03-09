@@ -28,10 +28,11 @@ import re
 from pathlib import Path
 from typing import Any, Dict, List, Tuple
 
+try:
+    from crewai.tools import tool
+except Exception:
+    from crewai import tool
 
-#_attach_as_tool = True
-# from crewai.tools import tool
-# @tool("combine_dependency_and_duration_tables")
 def combine_dependency_and_duration_tables(
     dependency_md: str,
     duration_md: str,
@@ -130,6 +131,32 @@ def combine_dependency_and_duration_tables(
     # Caller can decide what to do with missing_duration count.
 
     return render_markdown_table(combined_headers, combined_rows)
+
+
+@tool("combine_dependency_and_duration_tables_tool")
+def combine_dependency_and_duration_tables_tool(
+    dependency_md_path: str = "output/project_dependencies.md",
+    duration_md_path: str = "output/project_activity_durations.md",
+    output_md_path: str = "output/project_dependencies_durations_combined.md",
+) -> str:
+    """Combine dependency and duration markdown tables and write one output markdown file."""
+    dep_path = Path(dependency_md_path)
+    dur_path = Path(duration_md_path)
+    out_path = Path(output_md_path)
+
+    if not dep_path.exists():
+        raise FileNotFoundError(f"Dependency markdown not found: {dep_path}")
+    if not dur_path.exists():
+        raise FileNotFoundError(f"Duration markdown not found: {dur_path}")
+
+    combined_md = combine_dependency_and_duration_tables(
+        dep_path.read_text(encoding="utf-8"),
+        dur_path.read_text(encoding="utf-8"),
+    )
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(combined_md, encoding="utf-8")
+    return f"Combined table written to: {out_path.as_posix()}"
 
 
 # -------------------------

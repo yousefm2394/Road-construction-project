@@ -1,11 +1,10 @@
-| Phase number | Brief description                      | Detailed description                                                                                                                                                       |
-|--------------|---------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1            | Earthworks                            | Preparation and excavation of the site to create a stable base; this includes removing topsoil, grading the terrain, and ensuring proper drainage slopes are established. |
-| 2            | Drainage installation                 | Installation of side drains to manage surface water runoff effectively; ensuring drainage systems are compliant with AASHTO and Egyptian Code standards.                  |
-| 3            | Pavement sub-base                     | Construction of a sub-base layer to provide support for the asphalt surface; incorporating appropriate materials and compaction efforts to meet design speed requirements.  |
-| 4            | Pavement installation                 | Placement of pavement layers (asphalt) for the main road surface, ensuring compliance with quality standards and intended design speed; includes traffic capacity considerations. |
-| 5            | Sidewalks and curbs                   | Construction of designated sidewalks alongside the highway, including curb installation to enhance pedestrian safety and accessibility, as per specified design standards.    |
-| 6            | Signage and road markings             | Installation of traffic signs and road markings to improve road safety and vehicle flow; ensuring these are clearly visible and adhere to local regulations and safety standards. |
-| 7            | QA/QC (Quality Assurance/Quality Control) | Comprehensive quality checks are performed on all completed works to ensure compliance with project specifications and standards, identifying any areas needing correction.   |
-| 8            | Finishing works                        | Final touches on the construction, including aesthetic enhancements, addressing any outstanding items; verification that all aspects of the project are executed to satisfaction. |
-| 9            | Handover                              | Official handover of the completed highway link to the designated authority, ensuring all documentation, approvals, and compliance checks are finalized and submitted.          |
+| Phase number | Brief description         | Detailed description                                                                                     |
+|--------------|---------------------------|---------------------------------------------------------------------------------------------------------|
+| 1            | Earthworks                | Excavation, grading, and site preparation for the new highway link.                                     |
+| 2            | Drainage Installation     | Installation of side drains along the highway to ensure proper water management and prevent flooding.    |
+| 3            | Base Layer Construction    | Placement and compaction of base layers as per design standards to ensure structural integrity of the pavement. |
+| 4            | Asphalt Pavement          | Application of asphalt layers to form the road surface, ensuring adherence to quality standards.         |
+| 5            | Sidewalk Construction     | Construction of sidewalks adjacent to the roadway, including curbs and proper drainage integration.      |
+| 6            | Signage and Road Markings | Installation of necessary traffic signage and road markings as per regulatory standards for safety.     |
+| 7            | Quality Assurance/Quality Control | Conduct quality inspections and tests throughout the construction processes to ensure compliance with standards. |
+| 8            | Final Handover            | Completion of all works and formal handover of the project to the stakeholders after final inspections.  |
