@@ -1,9 +1,10 @@
-| Phase number | Brief description                  | Detailed description                                                                                                                                               |
-|--------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1            | Earthworks                         | Begin with site clearing and preparation, including excavation and grading for the highway alignment. Ensure proper elevation and slopes are established.       |
-| 2            | Drainage installation              | Install side drains as specified in the project scope to manage water runoff, followed by necessary backfilling and compaction to ensure proper drainage flow.  |
-| 3            | Pavement layer construction        | Lay down base and sub-base layers as per AASHTO and Egyptian Code standards, followed by asphalt installation for three lanes across the project length.       |
-| 4            | Sidewalk and curb construction     | Construct sidewalks on both sides of the highway, ensuring compliance with design standards. Install curbs adjacent to the sidewalks for proper delineation.     |
-| 5            | Signage and road markings          | Install necessary road signage and apply road markings to ensure safe navigation, aligning with safety standards and traffic flow needs.                         |
-| 6            | Quality assurance and control (QA/QC) | Conduct thorough inspections of all completed work phases, checking compliance with quality standards. Include surface testing of pavement and sidewalks.        |
-| 7            | Final handover                     | Prepare for the official handover of the highway link to stakeholders, including all documentation, warranty details, and adherence to safety and quality regulations. |
+| Phase number | Brief description        | Detailed description                                                 |
+|--------------|--------------------------|----------------------------------------------------------------------|
+| 1            | Earthworks               | Excavation and grading of the site to prepare for road foundation.  |
+| 2            | Drainage and culverts    | Installation of side drains as per design standards to ensure proper water management. |
+| 3            | Base layer construction   | Laying down the base layer for the pavement to support the upper layers. |
+| 4            | Pavement layers          | Placement of asphalt layers to form the durable roadway surface.    |
+| 5            | Sidewalk and curb construction | Construction of sidewalks and curbs along the new highway to ensure pedestrian access and safety. |
+| 6            | Signage and road markings | Installation of road signs and painting of road markings for driver guidance and safety. |
+| 7            | Quality Control (QA/QC)  | Conducting thorough inspections and quality checks of all constructed elements according to the specified standards. |
+| 8            | Handover                  | Final inspection and handover of the completed highway link to the relevant authorities. |

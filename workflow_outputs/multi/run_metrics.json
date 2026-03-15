@@ -1,59 +1,59 @@
 {
   "workflow": "multi",
   "status": "success",
-  "started_at_utc": "2026-03-09T21:22:46.133170+00:00",
-  "finished_at_utc": "2026-03-09T21:24:20.402813+00:00",
-  "duration_seconds": 94.27,
+  "started_at_utc": "2026-03-15T00:43:57.239554+00:00",
+  "finished_at_utc": "2026-03-15T00:44:55.634772+00:00",
+  "duration_seconds": 58.395,
   "token_usage": {
     "per_crew": {
       "core": {
-        "total_tokens": 5845,
-        "prompt_tokens": 4903,
+        "total_tokens": 6181,
+        "prompt_tokens": 5100,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 942,
+        "completion_tokens": 1081,
         "successful_requests": 4
       },
       "dependency": {
-        "total_tokens": 1402,
-        "prompt_tokens": 1068,
+        "total_tokens": 1515,
+        "prompt_tokens": 1088,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 334,
+        "completion_tokens": 427,
         "successful_requests": 2
       },
       "duration": {
-        "total_tokens": 4247,
-        "prompt_tokens": 2496,
+        "total_tokens": 3792,
+        "prompt_tokens": 2626,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 1751,
+        "completion_tokens": 1166,
         "successful_requests": 3
       },
       "materials": {
-        "total_tokens": 2478,
-        "prompt_tokens": 1674,
+        "total_tokens": 2748,
+        "prompt_tokens": 1799,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 804,
+        "completion_tokens": 949,
         "successful_requests": 1
       },
       "resource": {
-        "total_tokens": 9956,
-        "prompt_tokens": 6654,
+        "total_tokens": 10279,
+        "prompt_tokens": 7583,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 3302,
+        "completion_tokens": 2696,
         "successful_requests": 4
       },
       "cpm": {
-        "total_tokens": 3992,
-        "prompt_tokens": 3582,
+        "total_tokens": 3981,
+        "prompt_tokens": 3583,
         "cached_prompt_tokens": 0,
-        "completion_tokens": 410,
+        "completion_tokens": 398,
         "successful_requests": 5
       }
     },
     "total": {
-      "total_tokens": 27920,
-      "prompt_tokens": 20377,
+      "total_tokens": 28496,
+      "prompt_tokens": 21779,
       "cached_prompt_tokens": 0,
-      "completion_tokens": 7543,
+      "completion_tokens": 6717,
       "successful_requests": 19
     }
   }

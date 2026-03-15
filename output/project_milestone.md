@@ -1,11 +1,9 @@
-| Phase number | Brief description       | Detailed description                                                                                                                                   |
-|--------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1            | Earthworks              | Excavation and grading of the site to prepare for subgrade material placement. Removal of unsuitable materials and compaction of the subgrade.       |
-| 2            | Drainage installation   | Installation of side drains as per design specifications to ensure proper water runoff and drainage of the roadway.                                  |
-| 3            | Subbase preparation     | Placement and compaction of subbase material to provide a stable foundation for pavement layers.                                                     |
-| 4            | Pavement layer 1        | Installation of the first layer of pavement (base course) following the subbase preparation, including required compaction efforts.                   |
-| 5            | Pavement layer 2        | Installation of the second layer of pavement (surface course) to complete the roadway surface in accordance with design standards.                   |
-| 6            | Sidewalk and curb works | Construction of sidewalks along the highway, including curb installation as specified in the ancillary works.                                        |
-| 7            | Signage and markings    | Installation of road signage and road markings as part of the finishing works, ensuring compliance with traffic safety regulations.                  |
-| 8            | Quality Assurance/Control| Execution of the quality control processes to ensure all works meet the specified standards and regulations before handover.                         |
-| 9            | Handover                | Final inspection and handover of the completed highway link infrastructure including documentation to the relevant authorities or stakeholders.        |
+| Phase number | Brief description         | Detailed description                                           |
+|--------------|---------------------------|---------------------------------------------------------------|
+| 1            | Earthworks                | Excavate and remove topsoil; cut and fill operations for roadbed preparation. |
+| 2            | Drainage installation     | Install side drains to ensure proper water management along the roadway. |
+| 3            | Pavement layer construction | Place sub-base, base, and asphalt layers for the roadway surface. |
+| 4            | Sidewalk and curb construction | Build sidewalks alongside the road and install curbs to delineate the roadway from pedestrian areas. |
+| 5            | Signage and road markings | Install traffic signage and apply road markings to enhance safety and navigation. |
+| 6            | Quality Assurance/Quality Control (QA/QC) | Conduct inspections and testing to ensure compliance with quality standards and specifications. |
+| 7            | Final handover            | Complete project documentation; conduct final walkthrough; officially handover the roadway to the relevant authority. |

@@ -16,8 +16,9 @@ from rcp.tools.combine_dependency_duration_tables import (
     combine_dependency_and_duration_tables,
 )
 
-OUTPUT_DIR = Path("output")
-WORKFLOW_OUTPUT_ROOT = Path("workflow_outputs")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+OUTPUT_DIR = PROJECT_ROOT / "output"
+WORKFLOW_OUTPUT_ROOT = PROJECT_ROOT / "workflow_outputs"
 WORKFLOW_MULTI = "multi"
 WORKFLOW_SINGLE = "single"
 WORKFLOW_BOTH = "both"
@@ -71,6 +72,7 @@ def _write_metrics_files(metrics: Dict[str, Any]) -> None:
     history_path = WORKFLOW_OUTPUT_ROOT / "run_metrics_history.jsonl"
     with history_path.open("a", encoding="utf-8") as handle:
         handle.write(json.dumps(metrics) + "\n")
+    print(f"Appended run metrics to: {history_path}")
 
 
 def _parse_markdown_table(markdown_text: str) -> List[Dict[str, str]]:
@@ -215,6 +217,14 @@ def clear_output_dir(output_dir: Path = OUTPUT_DIR) -> None:
             item.unlink()
         elif item.is_dir():
             shutil.rmtree(item)
+
+
+def clear_metrics_history() -> None:
+    WORKFLOW_OUTPUT_ROOT.mkdir(parents=True, exist_ok=True)
+    history_path = WORKFLOW_OUTPUT_ROOT / "run_metrics_history.jsonl"
+    if history_path.exists():
+        history_path.unlink()
+        print(f"Cleared metrics history: {history_path}")
 
 
 def load_inputs() -> Dict[str, Any]:
@@ -385,6 +395,7 @@ def run_one_workflow(workflow: str, inputs: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def run_selected_workflows(workflow: str) -> List[Dict[str, Any]]:
+    clear_metrics_history()
     inputs = load_inputs()
     if workflow == WORKFLOW_BOTH:
         run_list = [WORKFLOW_MULTI, WORKFLOW_SINGLE]
@@ -404,6 +415,8 @@ def run_selected_workflows(workflow: str) -> List[Dict[str, Any]]:
 def benchmark_workflows(runs: int = 10, workflow: str = WORKFLOW_BOTH) -> Dict[str, Any]:
     if runs <= 0:
         raise ValueError("runs must be greater than 0")
+
+    clear_metrics_history()
 
     if workflow == WORKFLOW_BOTH:
         run_list = [WORKFLOW_MULTI, WORKFLOW_SINGLE]

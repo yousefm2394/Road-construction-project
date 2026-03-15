@@ -1,24 +1,21 @@
-| Phase number | Milestone name            | Activity ID   | Activity name                               | Duration (days) |
-|--------------|---------------------------|---------------|---------------------------------------------|------------------|
-| 1            | Earthworks                | P1-A00        | SUPER_START                                 | 0                |
-| 1            | Earthworks                | P1-A01        | Site clearance and grubbing                 | 7                |
-| 1            | Earthworks                | P1-A02        | Excavation for subgrade                     | 10               |
-| 1            | Earthworks                | P1-A03        | Compaction of subgrade material              | 5                |
-| 1            | Earthworks                | P1-A04        | Removal of unsuitable materials              | 3                |
-| 2            | Drainage installation     | P2-A01        | Excavation for side drains                  | 5                |
-| 2            | Drainage installation     | P2-A02        | Installation of side drains                  | 8                |
-| 2            | Drainage installation     | P2-A03        | Backfilling around side drains               | 4                |
-| 3            | Subbase preparation       | P3-A01        | Placement of subbase material                | 7                |
-| 3            | Subbase preparation       | P3-A02        | Compaction of subbase material               | 5                |
-| 4            | Pavement layer 1          | P4-A01        | Placement of base course                     | 10               |
-| 4            | Pavement layer 1          | P4-A02        | Compaction of base course                    | 5                |
-| 5            | Pavement layer 2          | P5-A01        | Placement of surface course                  | 10               |
-| 5            | Pavement layer 2          | P5-A02        | Compaction of surface course                 | 5                |
-| 6            | Sidewalk and curb works   | P6-A01        | Excavation for sidewalks                     | 5                |
-| 6            | Sidewalk and curb works   | P6-A02        | Placement of sidewalk materials              | 5                |
-| 6            | Sidewalk and curb works   | P6-A03        | Installation of curbs                        | 4                |
-| 7            | Signage and markings      | P7-A01        | Installation of road signage                 | 3                |
-| 7            | Signage and markings      | P7-A02        | Application of road markings                 | 3                |
-| 8            | Quality Assurance/Control  | P8-A01        | Quality inspection of all completed works    | 4                |
-| 9            | Handover                  | P9-A01        | Final inspection and documentation           | 5                |
-| 9            | Handover                  | P9-A99        | SUPER_FINISH                                | 0                |
+| Phase number | Milestone name                          | Activity ID | Activity name                             | Duration (days) |
+|--------------|-----------------------------------------|-------------|-------------------------------------------|------------------|
+| 1            | Earthworks                              | P1-A00      | SUPER_START                               | 0                |
+| 1            | Earthworks                              | P1-A01      | Excavate topsoil                          | 5                |
+| 1            | Earthworks                              | P1-A02      | Cut and fill operations                   | 10               |
+| 1            | Earthworks                              | P1-A03      | Compact subgrade                          | 7                |
+| 2            | Drainage installation                   | P2-A01      | Install side drains                       | 4                |
+| 2            | Drainage installation                   | P2-A02      | Backfill around side drains               | 3                |
+| 3            | Pavement layer construction              | P3-A01      | Place sub-base layer                      | 6                |
+| 3            | Pavement layer construction              | P3-A02      | Place base layer                          | 8                |
+| 3            | Pavement layer construction              | P3-A03      | Install asphalt layer                     | 5                |
+| 4            | Sidewalk and curb construction          | P4-A01      | Construct sidewalks                       | 10               |
+| 4            | Sidewalk and curb construction          | P4-A02      | Install curbs                             | 4                |
+| 4            | Sidewalk and curb construction          | P4-A03      | Conduct inspection on curbs and sidewalks | 2                |
+| 5            | Signage and road markings               | P5-A01      | Install traffic signage                   | 3                |
+| 5            | Signage and road markings               | P5-A02      | Apply road markings                       | 2                |
+| 6            | Quality Assurance/Quality Control (QA/QC)| P6-A01      | Conduct inspections                       | 5                |
+| 6            | Quality Assurance/Quality Control (QA/QC)| P6-A02      | Perform material testing                   | 4                |
+| 7            | Final handover                          | P7-A01      | Complete project documentation            | 2                |
+| 7            | Final handover                          | P7-A02      | Conduct final walkthrough                 | 1                |
+| 7            | Final handover                          | P7-A99      | SUPER_FINISH                             | 0                |

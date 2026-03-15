@@ -1,0 +1,597 @@
+{
+  "generated_at_utc": "2026-03-15T00:46:47.542649+00:00",
+  "runs_requested": 20,
+  "workflow_mode": "both",
+  "by_workflow": {
+    "multi": {
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "stats": {
+        "activities_count": {
+          "n": 20,
+          "mean": 49.7,
+          "variance": 42.11,
+          "std_dev": 6.4892218331630485,
+          "min": 38.0,
+          "max": 62.0
+        },
+        "activities_count_non_super": {
+          "n": 20,
+          "mean": 47.7,
+          "variance": 42.11,
+          "std_dev": 6.4892218331630485,
+          "min": 36.0,
+          "max": 60.0
+        },
+        "critical_yes_count": {
+          "n": 20,
+          "mean": 29.55,
+          "variance": 16.1475,
+          "std_dev": 4.0183952020676115,
+          "min": 22.0,
+          "max": 40.0
+        },
+        "tokens_total": {
+          "n": 20,
+          "mean": 28904.4,
+          "variance": 2441394.04,
+          "std_dev": 1562.4960927951147,
+          "min": 25805.0,
+          "max": 30870.0
+        },
+        "tokens_prompt": {
+          "n": 20,
+          "mean": 21318.2,
+          "variance": 710004.56,
+          "std_dev": 842.6176831754719,
+          "min": 19674.0,
+          "max": 22781.0
+        },
+        "tokens_completion": {
+          "n": 20,
+          "mean": 7586.2,
+          "variance": 790428.96,
+          "std_dev": 889.0607178365266,
+          "min": 6131.0,
+          "max": 9189.0
+        }
+      }
+    },
+    "single": {
+      "successful_runs": 20,
+      "failed_runs": 0,
+      "stats": {
+        "activities_count": {
+          "n": 20,
+          "mean": 36.0,
+          "variance": 84.8,
+          "std_dev": 9.20869154657707,
+          "min": 0.0,
+          "max": 46.0
+        },
+        "activities_count_non_super": {
+          "n": 20,
+          "mean": 34.1,
+          "variance": 77.79,
+          "std_dev": 8.81986394452885,
+          "min": 0.0,
+          "max": 44.0
+        },
+        "critical_yes_count": {
+          "n": 20,
+          "mean": 21.95,
+          "variance": 33.0475,
+          "std_dev": 5.748695504199191,
+          "min": 0.0,
+          "max": 30.0
+        },
+        "tokens_total": {
+          "n": 20,
+          "mean": 105547.8,
+          "variance": 7868177217.26,
+          "std_dev": 88702.74639074034,
+          "min": 62730.0,
+          "max": 437438.0
+        },
+        "tokens_prompt": {
+          "n": 20,
+          "mean": 96376.75,
+          "variance": 7386210256.4875,
+          "std_dev": 85943.06403944125,
+          "min": 55423.0,
+          "max": 416186.0
+        },
+        "tokens_completion": {
+          "n": 20,
+          "mean": 9171.05,
+          "variance": 8987638.0475,
+          "std_dev": 2997.938966606892,
+          "min": 6816.0,
+          "max": 21252.0
+        }
+      }
+    }
+  },
+  "run_records": [
+    {
+      "run_index": 1,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 54,
+      "activities_count_non_super": 52,
+      "critical_yes_count": 31,
+      "tokens_total": 29538,
+      "tokens_prompt": 21824,
+      "tokens_completion": 7714
+    },
+    {
+      "run_index": 1,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 25,
+      "tokens_total": 94034,
+      "tokens_prompt": 83842,
+      "tokens_completion": 10192
+    },
+    {
+      "run_index": 2,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 25,
+      "tokens_total": 26562,
+      "tokens_prompt": 20361,
+      "tokens_completion": 6201
+    },
+    {
+      "run_index": 2,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 24,
+      "tokens_total": 76357,
+      "tokens_prompt": 67433,
+      "tokens_completion": 8924
+    },
+    {
+      "run_index": 3,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 62,
+      "activities_count_non_super": 60,
+      "critical_yes_count": 40,
+      "tokens_total": 30537,
+      "tokens_prompt": 22781,
+      "tokens_completion": 7756
+    },
+    {
+      "run_index": 3,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 23,
+      "tokens_total": 75590,
+      "tokens_prompt": 67166,
+      "tokens_completion": 8424
+    },
+    {
+      "run_index": 4,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 58,
+      "activities_count_non_super": 56,
+      "critical_yes_count": 32,
+      "tokens_total": 30223,
+      "tokens_prompt": 22481,
+      "tokens_completion": 7742
+    },
+    {
+      "run_index": 4,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 46,
+      "activities_count_non_super": 44,
+      "critical_yes_count": 30,
+      "tokens_total": 79788,
+      "tokens_prompt": 70274,
+      "tokens_completion": 9514
+    },
+    {
+      "run_index": 5,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 54,
+      "activities_count_non_super": 52,
+      "critical_yes_count": 34,
+      "tokens_total": 30870,
+      "tokens_prompt": 21681,
+      "tokens_completion": 9189
+    },
+    {
+      "run_index": 5,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 0,
+      "activities_count_non_super": 0,
+      "critical_yes_count": 0,
+      "tokens_total": 437438,
+      "tokens_prompt": 416186,
+      "tokens_completion": 21252
+    },
+    {
+      "run_index": 6,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 38,
+      "activities_count_non_super": 36,
+      "critical_yes_count": 22,
+      "tokens_total": 25805,
+      "tokens_prompt": 19674,
+      "tokens_completion": 6131
+    },
+    {
+      "run_index": 6,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 36,
+      "activities_count_non_super": 34,
+      "critical_yes_count": 23,
+      "tokens_total": 69551,
+      "tokens_prompt": 61487,
+      "tokens_completion": 8064
+    },
+    {
+      "run_index": 7,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 48,
+      "activities_count_non_super": 46,
+      "critical_yes_count": 28,
+      "tokens_total": 28939,
+      "tokens_prompt": 20996,
+      "tokens_completion": 7943
+    },
+    {
+      "run_index": 7,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 32,
+      "activities_count_non_super": 30,
+      "critical_yes_count": 20,
+      "tokens_total": 64887,
+      "tokens_prompt": 57473,
+      "tokens_completion": 7414
+    },
+    {
+      "run_index": 8,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 50,
+      "activities_count_non_super": 48,
+      "critical_yes_count": 28,
+      "tokens_total": 30166,
+      "tokens_prompt": 21586,
+      "tokens_completion": 8580
+    },
+    {
+      "run_index": 8,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 26,
+      "tokens_total": 121559,
+      "tokens_prompt": 112090,
+      "tokens_completion": 9469
+    },
+    {
+      "run_index": 9,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 48,
+      "activities_count_non_super": 46,
+      "critical_yes_count": 28,
+      "tokens_total": 27938,
+      "tokens_prompt": 20839,
+      "tokens_completion": 7099
+    },
+    {
+      "run_index": 9,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 34,
+      "activities_count_non_super": 32,
+      "critical_yes_count": 20,
+      "tokens_total": 66188,
+      "tokens_prompt": 58642,
+      "tokens_completion": 7546
+    },
+    {
+      "run_index": 10,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 54,
+      "activities_count_non_super": 52,
+      "critical_yes_count": 32,
+      "tokens_total": 30716,
+      "tokens_prompt": 21800,
+      "tokens_completion": 8916
+    },
+    {
+      "run_index": 10,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 34,
+      "activities_count_non_super": 32,
+      "critical_yes_count": 21,
+      "tokens_total": 64158,
+      "tokens_prompt": 57342,
+      "tokens_completion": 6816
+    },
+    {
+      "run_index": 11,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 50,
+      "activities_count_non_super": 48,
+      "critical_yes_count": 28,
+      "tokens_total": 29134,
+      "tokens_prompt": 21458,
+      "tokens_completion": 7676
+    },
+    {
+      "run_index": 11,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 46,
+      "activities_count_non_super": 44,
+      "critical_yes_count": 28,
+      "tokens_total": 85411,
+      "tokens_prompt": 74906,
+      "tokens_completion": 10505
+    },
+    {
+      "run_index": 12,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 25,
+      "tokens_total": 27280,
+      "tokens_prompt": 20159,
+      "tokens_completion": 7121
+    },
+    {
+      "run_index": 12,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 36,
+      "activities_count_non_super": 34,
+      "critical_yes_count": 21,
+      "tokens_total": 70996,
+      "tokens_prompt": 62032,
+      "tokens_completion": 8964
+    },
+    {
+      "run_index": 13,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 44,
+      "activities_count_non_super": 42,
+      "critical_yes_count": 25,
+      "tokens_total": 27764,
+      "tokens_prompt": 20622,
+      "tokens_completion": 7142
+    },
+    {
+      "run_index": 13,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 25,
+      "tokens_total": 71367,
+      "tokens_prompt": 63426,
+      "tokens_completion": 7941
+    },
+    {
+      "run_index": 14,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 58,
+      "activities_count_non_super": 56,
+      "critical_yes_count": 34,
+      "tokens_total": 30692,
+      "tokens_prompt": 22541,
+      "tokens_completion": 8151
+    },
+    {
+      "run_index": 14,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 25,
+      "tokens_total": 133681,
+      "tokens_prompt": 124262,
+      "tokens_completion": 9419
+    },
+    {
+      "run_index": 15,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 50,
+      "activities_count_non_super": 48,
+      "critical_yes_count": 31,
+      "tokens_total": 29234,
+      "tokens_prompt": 21235,
+      "tokens_completion": 7999
+    },
+    {
+      "run_index": 15,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 36,
+      "activities_count_non_super": 34,
+      "critical_yes_count": 22,
+      "tokens_total": 269318,
+      "tokens_prompt": 258480,
+      "tokens_completion": 10838
+    },
+    {
+      "run_index": 16,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 26,
+      "tokens_total": 26614,
+      "tokens_prompt": 20467,
+      "tokens_completion": 6147
+    },
+    {
+      "run_index": 16,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 34,
+      "activities_count_non_super": 32,
+      "critical_yes_count": 21,
+      "tokens_total": 65919,
+      "tokens_prompt": 58824,
+      "tokens_completion": 7095
+    },
+    {
+      "run_index": 17,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 42,
+      "activities_count_non_super": 40,
+      "critical_yes_count": 28,
+      "tokens_total": 27174,
+      "tokens_prompt": 20484,
+      "tokens_completion": 6690
+    },
+    {
+      "run_index": 17,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 32,
+      "activities_count_non_super": 30,
+      "critical_yes_count": 19,
+      "tokens_total": 62730,
+      "tokens_prompt": 55423,
+      "tokens_completion": 7307
+    },
+    {
+      "run_index": 18,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 56,
+      "activities_count_non_super": 54,
+      "critical_yes_count": 33,
+      "tokens_total": 30504,
+      "tokens_prompt": 22355,
+      "tokens_completion": 8149
+    },
+    {
+      "run_index": 18,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 34,
+      "activities_count_non_super": 32,
+      "critical_yes_count": 20,
+      "tokens_total": 63517,
+      "tokens_prompt": 56066,
+      "tokens_completion": 7451
+    },
+    {
+      "run_index": 19,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 52,
+      "activities_count_non_super": 50,
+      "critical_yes_count": 31,
+      "tokens_total": 29902,
+      "tokens_prompt": 21241,
+      "tokens_completion": 8661
+    },
+    {
+      "run_index": 19,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 40,
+      "activities_count_non_super": 38,
+      "critical_yes_count": 24,
+      "tokens_total": 71615,
+      "tokens_prompt": 63023,
+      "tokens_completion": 8592
+    },
+    {
+      "run_index": 20,
+      "workflow": "multi",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\multi",
+      "activities_count": 52,
+      "activities_count_non_super": 50,
+      "critical_yes_count": 30,
+      "tokens_total": 28496,
+      "tokens_prompt": 21779,
+      "tokens_completion": 6717
+    },
+    {
+      "run_index": 20,
+      "workflow": "single",
+      "status": "success",
+      "output_dir": "C:\\Users\\moham\\Desktop\\Agents\\agents\\rcp\\workflow_outputs\\single",
+      "activities_count": 36,
+      "activities_count_non_super": 34,
+      "critical_yes_count": 22,
+      "tokens_total": 66852,
+      "tokens_prompt": 59158,
+      "tokens_completion": 7694
+    }
+  ]
+}
