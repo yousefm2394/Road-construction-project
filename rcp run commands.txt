@@ -1,0 +1,13 @@
+uv run run_multi
+
+uv run run_single
+
+uv run run_both
+
+Generic selector: uv run run_workflows --workflow both (or multi / single)
+
+uv run benchmark_workflows --runs 5 --workflow both
+
+uv run benchmark_workflows --runs 10 --workflow single
+
+uv run benchmark_workflows --runs 10 --workflow multi
